@@ -1,1 +1,273 @@
-<!DOCTYPE html> <html lang="pt-BR"> <head> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"> <meta name="theme-color" content="#0B1220"> <title>Tomadas — demonstração</title> <style>:root{color-scheme:dark;--fundo:#0B1220;--cartao:#151F33;--verde:#34D399;--cinza:#94A3B8;--ambar:#FBBF24;--vermelho:#F87171;--m3-primary:#D0BCFF;--m3-on-primary:#381E72;--m3-outline:#938F99;--m3-sv:#36343B;--m3-dialogo:#2B2930;--m3-on-surface:#E6E0E9;--m3-on-sv:#CAC4D0}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body,html{margin:0;height:100%}body{font-family:Roboto,"Segoe UI",system-ui,sans-serif;color:#fff;background:#05080f radial-gradient(900px 600px at 30% 10%,rgba(52,211,153,.1),transparent 60%),radial-gradient(800px 600px at 80% 90%,rgba(59,108,246,.12),transparent 60%);display:grid;place-items:center;overflow:hidden}.celular{position:relative;width:392px;height:min(850px,calc(100vh - 40px));border-radius:46px;padding:11px;background:linear-gradient(145deg,#2a2f3a,#11141a);box-shadow:0 0 0 2px #3a404c inset,0 30px 80px rgba(0,0,0,.6),0 0 0 1px #000}.celular::before{content:"";position:absolute;right:-3px;top:150px;width:3px;height:90px;border-radius:0 3px 3px 0;background:#2a2f3a;box-shadow:0 120px 0 #2a2f3a}.tela{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:var(--fundo);display:flex;flex-direction:column}.camera{position:absolute;top:10px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#05070b;box-shadow:0 0 0 2px #10141c;z-index:30}@media (max-width:520px),(max-height:560px){body{display:block;background:var(--fundo)}.celular{width:100%;height:100%;height:100dvh;border-radius:0;padding:0;background:0 0;box-shadow:none}.camera,.celular::before{display:none}.tela{border-radius:0}.barra-status{display:none!important}.gestos{display:none!important}.app,.relatorio{padding-top:env(safe-area-inset-top)}}.barra-status{height:34px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:4px 26px 0;font-size:13px;font-weight:500;color:#e5e7eb}.barra-status .icones{display:flex;gap:6px;align-items:center}.gestos{height:20px;flex:none;display:grid;place-items:center}.gestos i{width:110px;height:4px;border-radius:2px;background:rgba(255,255,255,.55)}.app{flex:1;min-height:0;display:flex;flex-direction:column;padding:16px 16px 0}.cab{display:flex;align-items:center}.cab h1{flex:1;margin:0;font-size:26px;font-weight:700;letter-spacing:0}.txtbtn{background:0 0;border:0;font:inherit;font-weight:500;padding:10px 12px;border-radius:20px;cursor:pointer}.txtbtn:hover{background:rgba(255,255,255,.06)}.txtbtn:active{background:rgba(255,255,255,.12)}.txtbtn.parear{color:var(--cinza);font-size:15px}.txtbtn.relat{color:var(--verde);font-size:16px}.resumo{color:var(--cinza);font-size:15px;font-variant-numeric:tabular-nums}.demo{margin-top:6px;align-self:flex-start;font-size:11.5px;color:var(--cinza);border:1px solid rgba(148,163,184,.25);border-radius:999px;padding:2px 9px}.alerta{font-size:14px;font-weight:600;margin-top:6px;line-height:1.3;animation:surge .25s ease-out}.erro{color:var(--vermelho);font-size:13px;margin-top:6px}@keyframes surge{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}.lista{flex:1;min-height:0;overflow-y:auto;margin-top:12px;padding-bottom:16px;display:flex;flex-direction:column;gap:10px;scrollbar-width:none}.lista::-webkit-scrollbar{display:none}.card{background:var(--cartao);border-radius:14px;padding:16px;display:flex;align-items:center}.ponto{width:10px;height:10px;border-radius:50%;flex:none;transition:background .2s}.info{flex:1;min-width:0;padding-left:12px}.nome{font-size:18px;font-weight:600;line-height:1.35}.linha{font-size:14px;color:var(--cinza);font-variant-numeric:tabular-nums;line-height:1.4}.sw{position:relative;width:52px;height:32px;flex:none;margin-left:8px;border-radius:16px;border:2px solid var(--m3-outline);background:var(--m3-sv);cursor:pointer;padding:0;transition:background .2s,border-color .2s}.sw::after{content:"";position:absolute;top:50%;left:6px;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:var(--m3-outline);transition:left .2s cubic-bezier(.2,0,0,1),width .2s,height .2s,margin .2s,background .2s}.sw[aria-checked=true]{background:var(--m3-primary);border-color:var(--m3-primary)}.sw[aria-checked=true]::after{left:22px;width:24px;height:24px;margin-top:-12px;background:var(--m3-on-primary)}.sw:hover::before{content:"";position:absolute;inset:-6px;border-radius:22px;background:rgba(255,255,255,.04)}.sw:disabled{opacity:.38;cursor:default}.sw:focus-visible{outline:2px solid var(--m3-primary);outline-offset:3px}.veu{position:absolute;inset:0;background:rgba(0,0,0,.45);display:none;align-items:center;justify-content:center;z-index:20;padding:24px}.veu.aberto{display:flex;animation:aparece .15s ease-out}@keyframes aparece{from{opacity:0}to{opacity:1}}.dialogo{background:var(--m3-dialogo);border-radius:28px;padding:24px;width:100%;max-width:312px;color:var(--m3-on-sv);animation:cresce .2s cubic-bezier(.2,0,0,1)}@keyframes cresce{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}.dialogo h2{margin:0 0 16px;font-size:24px;font-weight:400;color:var(--m3-on-surface);line-height:1.3}.dialogo p{margin:0;font-size:14px;line-height:1.45}.dialogo .codigo{font-size:38px;font-weight:700;color:var(--verde);margin:12px 0;letter-spacing:.02em}.dialogo .peq{color:var(--cinza);font-size:13px}.acoes{display:flex;justify-content:flex-end;gap:8px;margin-top:24px}.acoes button{background:0 0;border:0;color:var(--m3-primary);font:500 14px Roboto,"Segoe UI",sans-serif;padding:10px 12px;border-radius:20px;cursor:pointer}.acoes button:hover{background:rgba(208,188,255,.08)}.relatorio{position:absolute;inset:0;background:#0e1420;display:none;flex-direction:column;z-index:10}.relatorio.aberto{display:flex;animation:entra .22s cubic-bezier(.2,0,0,1)}@keyframes entra{from{transform:translateX(30px);opacity:0}to{transform:none;opacity:1}}.relatorio .voltar{padding:0 8px;flex:none}.relatorio .voltar button{color:var(--verde);font-size:16px}.relatorio iframe{flex:1;border:0;width:100%;background:#0e1420}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.fechar-demo{position:fixed;top:16px;right:16px;z-index:50;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.14);background:rgba(21,31,51,.85);color:#cbd5e1;display:grid;place-items:center;cursor:pointer;transition:background .15s,color .15s}.fechar-demo:hover{background:#c42b1c;color:#fff;border-color:#c42b1c}.fechar-demo:focus-visible{outline:2px solid var(--verde);outline-offset:2px}@media (max-width:520px),(max-height:560px){.fechar-demo{top:auto;bottom:calc(14px + env(safe-area-inset-bottom));right:14px;width:36px;height:36px;opacity:.8}}@media (prefers-reduced-motion:reduce){*,::after,::before{animation:none!important;transition:none!important}}</style> </head> <body> <button class="fechar-demo" data-janela="fechar" title="Fechar a demonstração e voltar para Meus Projetos" aria-label="Fechar a demonstração"> <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> </button> <div class="celular"> <div class="tela" id="tela"> <div class="camera" aria-hidden="true"></div> <div class="barra-status" aria-hidden="true"> <span id="hora">--:--</span> <span class="icones"> <svg width="16" height="12" viewBox="0 0 16 12"><path fill="#e5e7eb" d="M8 11.5 0.6 3.9a10.5 10.5 0 0 1 14.8 0z"/></svg> <svg width="15" height="12" viewBox="0 0 15 12"><path fill="#e5e7eb" d="M1 11h2V8H1zm3.5 0h2V6h-2zM8 11h2V3.5H8zm3.5 0h2V1h-2z"/></svg> <svg width="24" height="12" viewBox="0 0 24 12"><rect x=".5" y=".5" width="20" height="11" rx="3" fill="none" stroke="#e5e7eb" opacity=".6"/><rect x="2" y="2" width="14" height="8" rx="1.6" fill="#e5e7eb"/><rect x="21.5" y="4" width="2" height="4" rx="1" fill="#e5e7eb" opacity=".6"/></svg> </span> </div> <main class="app" id="app"> <div class="cab"> <h1>Tomadas</h1> <button class="txtbtn parear" id="btParear">Parear</button> <button class="txtbtn relat" id="btRelatorio">Relatório</button> </div> <div class="resumo" id="resumo">Conectando…</div> <div class="demo">Demonstração · dados fictícios</div> <div id="avisos" aria-live="polite"></div> <div class="lista" id="lista"></div> </main> <section class="relatorio" id="relatorio" aria-label="Relatório de consumo"> <div class="voltar"><button class="txtbtn" id="btVoltar">‹ Voltar</button></div> <iframe id="quadro" title="Relatório de consumo"></iframe> </section> <div class="veu" id="veu" role="dialog" aria-modal="true"><div class="dialogo" id="dialogo"></div></div> <div class="gestos" aria-hidden="true"><i></i></div> </div> </div> <script src="janela-demo.js"></script> <script src="arrastar-rolar.js"></script> <script src="sim.js"></script> <script>'use strict';const i3_0x2d2d5d=i3_0x3e60;(function(_0x1f381c,_0x1d4952){const _0xd10f36=i3_0x3e60,_0x328fce=_0x1f381c();while(!![]){try{const _0x3623f8=parseInt(_0xd10f36(0x145))/0x1+parseInt(_0xd10f36(0x135))/0x2*(parseInt(_0xd10f36(0x123))/0x3)+parseInt(_0xd10f36(0x10c))/0x4*(-parseInt(_0xd10f36(0x153))/0x5)+-parseInt(_0xd10f36(0x127))/0x6+parseInt(_0xd10f36(0x12a))/0x7+-parseInt(_0xd10f36(0x113))/0x8+parseInt(_0xd10f36(0x13f))/0x9;if(_0x3623f8===_0x1d4952)break;else _0x328fce['push'](_0x328fce['shift']());}catch(_0x1045f3){_0x328fce['push'](_0x328fce['shift']());}}}(i3_0x35cc,0x8390b));const sim=SimTomadas[i3_0x2d2d5d(0x120)](),$=_0x477e03=>document[i3_0x2d2d5d(0x146)](_0x477e03),br=(_0x55d376,_0x8ddce)=>_0x55d376[i3_0x2d2d5d(0x186)](i3_0x2d2d5d(0x185),{'minimumFractionDigits':_0x8ddce,'maximumFractionDigits':_0x8ddce,'useGrouping':![]});let estado=null,ocupado=null,erro=null;const cartoes=new Map();function duracao(_0x17db39){const _0x2723f5=i3_0x2d2d5d,_0x4b1e36=Math[_0x2723f5(0x136)](0x1,Math['floor'](_0x17db39/0x3e8));return _0x4b1e36<0x5a?_0x4b1e36+'\x20s':_0x4b1e36<0x1518?Math[_0x2723f5(0x10b)](_0x4b1e36/0x3c)+_0x2723f5(0x125):Math['floor'](_0x4b1e36/0xe10)+_0x2723f5(0x13d)+Math[_0x2723f5(0x10b)](_0x4b1e36%0xe10/0x3c)+_0x2723f5(0x125);}function i3_0x3e60(_0x158a04,_0x23d4b2){_0x158a04=_0x158a04-0x105;const _0x35cc91=i3_0x35cc();let _0x3e6033=_0x35cc91[_0x158a04];if(i3_0x3e60['AsgfMM']===undefined){var _0x2c2291=function(_0x2a2682){const _0x1c2170='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x267997='',_0x477e03='';for(let _0x55d376=0x0,_0x8ddce,_0x17db39,_0x4b1e36=0x0;_0x17db39=_0x2a2682['charAt'](_0x4b1e36++);~_0x17db39&&(_0x8ddce=_0x55d376%0x4?_0x8ddce*0x40+_0x17db39:_0x17db39,_0x55d376++%0x4)?_0x267997+=String['fromCharCode'](0xff&_0x8ddce>>(-0x2*_0x55d376&0x6)):0x0){_0x17db39=_0x1c2170['indexOf'](_0x17db39);}for(let _0x553205=0x0,_0x5786b0=_0x267997['length'];_0x553205<_0x5786b0;_0x553205++){_0x477e03+='%'+('00'+_0x267997['charCodeAt'](_0x553205)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x477e03);};i3_0x3e60['kUgJcJ']=_0x2c2291,i3_0x3e60['jjftpr']={},i3_0x3e60['AsgfMM']=!![];}const _0x3e3c3a=_0x35cc91[0x0];i3_0x3e60['VmYoaH']!==_0x3e3c3a&&(i3_0x3e60['jjftpr']={},i3_0x3e60['VmYoaH']=_0x3e3c3a);const _0x1ea012=i3_0x3e60['jjftpr'][_0x158a04];return _0x1ea012===undefined?(_0x3e6033=i3_0x3e60['kUgJcJ'](_0x3e6033),i3_0x3e60['jjftpr'][_0x158a04]=_0x3e6033):_0x3e6033=_0x1ea012,_0x3e6033;}function desenhar(){const _0x3b1d03=i3_0x2d2d5d,_0x553205=estado;if(!_0x553205)return;const _0x5786b0=_0x553205[_0x3b1d03(0x140)]['reduce']((_0x35f5db,_0x546246)=>_0x35f5db+_0x546246['w'],0x0),_0xb3b3ce=_0x553205[_0x3b1d03(0x140)][_0x3b1d03(0x184)]((_0x39a903,_0x5652e5)=>_0x39a903+_0x5652e5[_0x3b1d03(0x110)],0x0);$(_0x3b1d03(0x168))['textContent']=_0x3b1d03(0x10e)[_0x3b1d03(0x134)](br(_0x5786b0,0x0),_0x3b1d03(0x137))['concat'](br(_0xb3b3ce/0x3e8,0x2),_0x3b1d03(0x172))['concat'](br(_0xb3b3ce/0x3e8*_0x553205[_0x3b1d03(0x14c)],0x2));const _0x551612=$(_0x3b1d03(0x16a)),_0x1b8eae=(erro||'')+_0x553205[_0x3b1d03(0x13e)]['map'](_0x4ffcd1=>_0x4ffcd1[_0x3b1d03(0x117)]+_0x4ffcd1[_0x3b1d03(0x147)])[_0x3b1d03(0x10f)]('|');if(_0x551612[_0x3b1d03(0x142)]['k']!==_0x1b8eae){_0x551612[_0x3b1d03(0x142)]['k']=_0x1b8eae,_0x551612[_0x3b1d03(0x11e)]='';if(erro){const _0x48b4da=document[_0x3b1d03(0x133)]('div');_0x48b4da[_0x3b1d03(0x16e)]=_0x3b1d03(0x128),_0x48b4da[_0x3b1d03(0x11e)]=erro,_0x551612[_0x3b1d03(0x122)](_0x48b4da);}_0x553205[_0x3b1d03(0x13e)][_0x3b1d03(0x15d)](_0x5798db=>{const _0x34f063=_0x3b1d03,_0x1e6423=document[_0x34f063(0x133)](_0x34f063(0x139));_0x1e6423[_0x34f063(0x16e)]=_0x34f063(0x12e),_0x1e6423[_0x34f063(0x121)][_0x34f063(0x14e)]=_0x5798db[_0x34f063(0x138)]===_0x34f063(0x15e)?_0x34f063(0x167):_0x5798db[_0x34f063(0x138)]===_0x34f063(0x155)?_0x34f063(0x11d):'var(--ambar)',_0x1e6423['textContent']='⚠\x20'+_0x5798db[_0x34f063(0x147)],_0x551612[_0x34f063(0x122)](_0x1e6423);});}_0x553205[_0x3b1d03(0x140)][_0x3b1d03(0x15d)](_0x5bfe9b=>{const _0x2f2e6d=_0x3b1d03;let _0x4daf3c=cartoes[_0x2f2e6d(0x152)](_0x5bfe9b['id']);if(!_0x4daf3c){const _0x53378c=document[_0x2f2e6d(0x133)](_0x2f2e6d(0x139));_0x53378c[_0x2f2e6d(0x16e)]=_0x2f2e6d(0x17c),_0x53378c['innerHTML']='<span\x20class=\x22ponto\x22></span><div\x20class=\x22info\x22><div\x20class=\x22nome\x22></div><div\x20class=\x22linha\x22></div></div><button\x20class=\x22sw\x22\x20role=\x22switch\x22></button>',_0x4daf3c={'el':_0x53378c,'ponto':_0x53378c[_0x2f2e6d(0x14a)](_0x2f2e6d(0x181)),'nome':_0x53378c[_0x2f2e6d(0x14a)](_0x2f2e6d(0x17f)),'linha':_0x53378c[_0x2f2e6d(0x14a)]('.linha'),'sw':_0x53378c[_0x2f2e6d(0x14a)](_0x2f2e6d(0x13b))},_0x4daf3c['sw'][_0x2f2e6d(0x174)](_0x2f2e6d(0x157),()=>{const _0x2d1ded=_0x2f2e6d,_0x34bad1=estado[_0x2d1ded(0x140)]['find'](_0x1e8678=>_0x1e8678['id']===_0x5bfe9b['id']);if(!_0x34bad1[_0x2d1ded(0x12c)])mandar(_0x34bad1,!![]);else confirmar(_0x34bad1);}),cartoes[_0x2f2e6d(0x189)](_0x5bfe9b['id'],_0x4daf3c),$(_0x2f2e6d(0x13a))[_0x2f2e6d(0x122)](_0x53378c);}const _0x1f9052=_0x5bfe9b[_0x2f2e6d(0x182)],_0x47a0f5=_0x5bfe9b[_0x2f2e6d(0x111)]||{},_0x2218df=!_0x1f9052&&_0x47a0f5[_0x2f2e6d(0x159)]===_0x2f2e6d(0x179),_0xbac6ab=_0x2218df?'var(--ambar)':_0x2f2e6d(0x167),_0x677ed4=_0x2218df?'Reconectando…\x20('[_0x2f2e6d(0x134)](_0x47a0f5[_0x2f2e6d(0x115)]||0x0,_0x2f2e6d(0x12f)):_0x47a0f5[_0x2f2e6d(0x187)]>0x0?_0x2f2e6d(0x11f)+duracao(Date[_0x2f2e6d(0x176)]()-_0x47a0f5[_0x2f2e6d(0x187)])+_0x2f2e6d(0x107):_0x2f2e6d(0x10a);_0x4daf3c['ponto'][_0x2f2e6d(0x121)][_0x2f2e6d(0x183)]=!_0x1f9052?_0xbac6ab:_0x5bfe9b[_0x2f2e6d(0x12c)]?_0x2f2e6d(0x11d):_0x2f2e6d(0x17d),_0x4daf3c['nome'][_0x2f2e6d(0x11e)]=_0x5bfe9b[_0x2f2e6d(0x109)][_0x2f2e6d(0x141)](/\.+$/,''),_0x4daf3c[_0x2f2e6d(0x12d)][_0x2f2e6d(0x11e)]=!_0x1f9052?_0x677ed4:''[_0x2f2e6d(0x134)](br(_0x5bfe9b['w'],0x1),'\x20W\x20\x20•\x20\x20hoje\x20')[_0x2f2e6d(0x134)](br(_0x5bfe9b[_0x2f2e6d(0x110)]/0x3e8,0x2),'\x20kWh\x20\x20•\x20\x20R$\x20')[_0x2f2e6d(0x134)](br(_0x5bfe9b[_0x2f2e6d(0x110)]/0x3e8*_0x553205['tarifa'],0x2)),_0x4daf3c[_0x2f2e6d(0x12d)]['style'][_0x2f2e6d(0x14e)]=_0x1f9052?_0x2f2e6d(0x17d):_0xbac6ab,_0x4daf3c['sw'][_0x2f2e6d(0x11c)](_0x2f2e6d(0x154),String(_0x5bfe9b[_0x2f2e6d(0x12c)])),_0x4daf3c['sw'][_0x2f2e6d(0x11c)]('aria-label',(_0x5bfe9b[_0x2f2e6d(0x12c)]?_0x2f2e6d(0x126):_0x2f2e6d(0x15c))+_0x5bfe9b[_0x2f2e6d(0x109)]),_0x4daf3c['sw'][_0x2f2e6d(0x119)]=!_0x1f9052||ocupado===_0x5bfe9b['id'];});}function mandar(_0x318332,_0x4ba679){ocupado=_0x318332['id'],desenhar(),setTimeout(()=>{const _0xdfa8d5=i3_0x3e60;try{estado=sim[_0xdfa8d5(0x14d)](_0x318332['id'],_0x4ba679),erro=null;}catch(_0x4d9013){erro=_0xdfa8d5(0x118)[_0xdfa8d5(0x134)](_0x4ba679?'ligar':_0xdfa8d5(0x130),':\x20')[_0xdfa8d5(0x134)](_0x4d9013['message']);}ocupado=null,desenhar();},0x1c2);}function abrirDialogo(_0x38d4c0,_0xfe94ce){const _0x87c15a=i3_0x2d2d5d,_0x383e34=$(_0x87c15a(0x16d));_0x383e34[_0x87c15a(0x131)]=_0x38d4c0;const _0x2160ab=document[_0x87c15a(0x133)]('div');_0x2160ab['className']='acoes',_0xfe94ce[_0x87c15a(0x15d)](([_0x268e15,_0x529a1d])=>{const _0x16704e=_0x87c15a,_0xee007a=document[_0x16704e(0x133)](_0x16704e(0x112));_0xee007a[_0x16704e(0x11e)]=_0x268e15,_0xee007a['onclick']=()=>{fecharDialogo(),_0x529a1d&&_0x529a1d();},_0x2160ab[_0x16704e(0x122)](_0xee007a);}),_0x383e34['append'](_0x2160ab),$('veu')[_0x87c15a(0x162)][_0x87c15a(0x11a)](_0x87c15a(0x171)),_0x2160ab[_0x87c15a(0x144)][_0x87c15a(0x166)]();}function fecharDialogo(){const _0x281314=i3_0x2d2d5d;$(_0x281314(0x17e))[_0x281314(0x162)][_0x281314(0x160)]('aberto');}$('veu')['addEventListener'](i3_0x2d2d5d(0x157),_0x5014e5=>{const _0x1a2aa9=i3_0x2d2d5d;if(_0x5014e5[_0x1a2aa9(0x15a)]===$(_0x1a2aa9(0x17e)))fecharDialogo();}),addEventListener(i3_0x2d2d5d(0x163),_0x4a411a=>{const _0x2789c4=i3_0x2d2d5d;if(_0x4a411a['key']==='Escape'){if($(_0x2789c4(0x17e))[_0x2789c4(0x162)][_0x2789c4(0x105)](_0x2789c4(0x171)))fecharDialogo();else{if($('relatorio')[_0x2789c4(0x162)][_0x2789c4(0x105)](_0x2789c4(0x171)))fecharRelatorio();}}});const esc=_0x38cefd=>_0x38cefd[i3_0x2d2d5d(0x141)](/[&<>"]/g,_0x2f012c=>({'&':i3_0x2d2d5d(0x108),'<':i3_0x2d2d5d(0x177),'>':i3_0x2d2d5d(0x149),'\x22':i3_0x2d2d5d(0x188)}[_0x2f012c]));function confirmar(_0x3eb8b6){const _0x235a35=i3_0x2d2d5d;abrirDialogo(_0x235a35(0x161)[_0x235a35(0x134)](esc(_0x3eb8b6['nome'][_0x235a35(0x141)](/\.+$/,'')),_0x235a35(0x116)),[[_0x235a35(0x15b)],[_0x235a35(0x11b),()=>mandar(_0x3eb8b6,![])]]);}$('btParear')[i3_0x2d2d5d(0x129)]=()=>{const _0x54898c=i3_0x2d2d5d,_0x5cecc6=sim[_0x54898c(0x165)]()[_0x54898c(0x114)];abrirDialogo(_0x54898c(0x164)['concat'](_0x5cecc6[_0x54898c(0x173)](0x0,0x3),'\x20')[_0x54898c(0x134)](_0x5cecc6[_0x54898c(0x173)](0x3),_0x54898c(0x132)),[['Fechar']]);};const quadro=$(i3_0x2d2d5d(0x150));addEventListener(i3_0x2d2d5d(0x143),_0x19c176=>{const _0x4a920f=i3_0x2d2d5d;if(_0x19c176['source']!==quadro[_0x4a920f(0x14b)])return;const _0x4c7d46=_0x19c176[_0x4a920f(0x175)]||{};if(_0x4c7d46['demoTomadas']==='ola')_0x19c176[_0x4a920f(0x148)][_0x4a920f(0x15f)]({'demoTomadas':_0x4a920f(0x16b)},'*');else{if(_0x4c7d46[_0x4a920f(0x180)]===_0x4a920f(0x151)){let _0x330285;try{_0x330285={'resultado':sim[_0x4c7d46[_0x4a920f(0x17a)]](..._0x4c7d46[_0x4a920f(0x124)]||[])};}catch(_0x3219b2){_0x330285={'erro':_0x3219b2[_0x4a920f(0x143)]};}_0x19c176[_0x4a920f(0x148)][_0x4a920f(0x15f)](Object[_0x4a920f(0x106)]({'demoTomadas':_0x4a920f(0x178),'id':_0x4c7d46['id']},_0x330285),'*');}}}),sim['aoMudar'](_0x27e57c=>{const _0x17a4e7=i3_0x2d2d5d;if($(_0x17a4e7(0x158))[_0x17a4e7(0x162)][_0x17a4e7(0x105)](_0x17a4e7(0x171))&&quadro[_0x17a4e7(0x14b)])quadro[_0x17a4e7(0x14b)]['postMessage']({'demoTomadas':_0x17a4e7(0x159),'estado':_0x27e57c},'*');}),$(i3_0x2d2d5d(0x16f))['onclick']=()=>{const _0x38ea54=i3_0x2d2d5d;$(_0x38ea54(0x158))[_0x38ea54(0x162)][_0x38ea54(0x11a)]('aberto'),quadro['src']='relatorio.html';};function fecharRelatorio(){const _0x3b079f=i3_0x2d2d5d;$(_0x3b079f(0x158))[_0x3b079f(0x162)][_0x3b079f(0x160)]('aberto'),quadro[_0x3b079f(0x169)]=_0x3b079f(0x16c);}$(i3_0x2d2d5d(0x10d))[i3_0x2d2d5d(0x129)]=fecharRelatorio,sim[i3_0x2d2d5d(0x14f)](_0x5c80f5=>{estado=_0x5c80f5,desenhar();}),estado=sim[i3_0x2d2d5d(0x159)](),desenhar();function relogio(){const _0x2a54f6=i3_0x2d2d5d,_0x49a717=new Date();$(_0x2a54f6(0x13c))['textContent']=String(_0x49a717['getHours']())[_0x2a54f6(0x12b)](0x2,'0')+':'+String(_0x49a717[_0x2a54f6(0x170)]())[_0x2a54f6(0x12b)](0x2,'0');}relogio(),setInterval(relogio,0x1388);if(new URLSearchParams(location[i3_0x2d2d5d(0x156)])[i3_0x2d2d5d(0x17b)](i3_0x2d2d5d(0x158)))$(i3_0x2d2d5d(0x16f))[i3_0x2d2d5d(0x157)]();function i3_0x35cc(){const _0x2b1afd=['tgLNyxiG','zM9YrwfJAa','ywX0BW','Cg9ZDe1LC3nHz2u','CMvTB3zL','pgGYpKrLC2XPz2fYia','y2XHC3nmAxn0','A2v5zg93BG','pgGYpLbHCMvHCIbVDxrYBYbHCgfYzwXOBZWVAdi+pha+tM8GyxbHCMvSAg8GBM92BYWGywjYysbVigfWCcbuB21HzgfZiguGzgLNAxrLigvZDguGy8oZzgLNBZO8l3a+cIaGica8zgL2ignSyxnZpsjJB2rPz28IpG','CgfYzwfYqwjYAxi','zM9JDxm','DMfYkc0TDMvYBwvSAg8P','CMvZDw1V','C3jJ','yxzPC29Z','B2XH','ywjVDxq6yMXHBMS','zgLHBg9NBW','y2XHC3noyw1L','yNrszwXHDg9YAw8','z2v0twLUDxrLCW','ywjLCNrV','igTxAcaG4OcIicbsjca','C2XPy2u','ywrKrxzLBNrmAxn0zw5LCG','zgf0yq','BM93','jMX0oW','CMvZCg9ZDge','CMvJB25Ly3rHBMrV','Bwv0B2rV','AgfZ','y2fYza','DMfYkc0Ty2LUEMeP','DMv1','lM5VBwu','zgvTB1rVBwfKyxm','lNbVBNrV','B25SAw5L','yMfJA2DYB3vUza','CMvKDwnL','ChqTqLi','Dg9mB2nHBgvtDhjPBMC','zM9YyurLC2rL','jNf1B3q7','C2v0','y29UDgfPBNm','yxnZAwDU','iokaLcbVignVBgv0B3iGy29UDgLUDweGDgvUDgfUzg8','jMfTCdS','BM9Tzq','u2vTihjLC3bVC3rH','zMXVB3i','mtKWody4uM5rALzp','yNrwB2X0yxi','qwDVCMe6ia','AM9PBG','Ag9QzvDO','y29UzxHHBW','yNv0Dg9U','nZy1oty2ngXHq3fSuG','y29KAwDV','DgvUDgf0AxzHCW','pZWVAdi+pha+qsb0B21HzgeGy29YDgeGysbLBMvYz2LHigrVigfWyxjLBgHVigXPz2fKBYbUzwXHlJWVCd4','y2HHDMu','tSoJBYbKzxuGCgfYysa','zgLZywjSzwq','ywrK','rgvZBgLNyxi','C2v0qxr0CMLIDxrL','DMfYkc0TDMvYzguP','Dgv4DenVBNrLBNq','rM9YysbOW6eG','y3jPyxi','C3r5Bgu','yxbWzw5K','mtHkBKf2vwW','yxjNCW','ig1PBG','rgvZBgLNyxiG','ntK3ndmXngXyuNb5DW','zxjYBW','B25JBgLJAW','ndq2ndyWn29VyvjcuG','CgfKu3rHCNq','BgLNywrH','BgLUAge','ywXLCNrH','ihrLBNrHDgL2yxmP','zgvZBgLNyxi','Aw5Uzxjive1m','pc9KAxy+phaGy2XHC3m9iNbLCsi+vMfSzsbWB3iGmtaGBwLUDxrVCYbLihvTysb2zxOGC8oZlIbpigfWyxjLBgHVig5VDM8GChjLy2LZysbLC3rHCIbUBYbxAs1gAsbKzsbJyxnHlJWVCd4','y3jLyxrLrwXLBwvUDa','y29Uy2f0','otGWmhjHEuLOrG','Bwf4','ifCGiokaOIaGsg9QztOG','BML2zwW','zgL2','BgLZDge','lNn3','Ag9Yyq','igGG','ywXLCNrHCW','mtCXndaXmZfKD0HrEeW','Dg9TywrHCW','CMvWBgfJzq','zgf0yxnLDa','BwvZC2fNzq','BgfZDenOAwXK','mJa2nZeWAhD5DeDk','z2v0rwXLBwvUDej5swq','BxnN','C291CMnL','jMD0oW','CxvLCNLtzwXLy3rVCG','y29UDgvUDfDPBMrVDW','DgfYAwzH','BgLNyxi','y29SB3i','yw9nDwrHCG','CxvHzhjV','y2HHBwfY','z2v0','mZbIq0D3Dhm','yxjPys1JAgvJA2vK','Aw5MBW','C2vHCMnO','y2XPy2S','CMvSyxrVCMLV','zxn0ywrV','DgfYz2v0','q2fUy2vSyxi'];i3_0x35cc=function(){return _0x2b1afd;};return i3_0x35cc();}</script> </body> </html> 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B1220">
+<title>Tomadas — demonstração</title>
+<style>
+  /* Cores do app (MainActivity.kt) + Material 3 tema escuro padrão (darkColorScheme) */
+  :root {
+    color-scheme: dark;
+    --fundo: #0B1220; --cartao: #151F33; --verde: #34D399; --cinza: #94A3B8; --ambar: #FBBF24; --vermelho: #F87171;
+    --m3-primary: #D0BCFF; --m3-on-primary: #381E72; --m3-outline: #938F99; --m3-sv: #36343B;
+    --m3-dialogo: #2B2930; --m3-on-surface: #E6E0E9; --m3-on-sv: #CAC4D0;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    font-family: Roboto, "Segoe UI", system-ui, sans-serif; color: #fff;
+    background: #05080f radial-gradient(900px 600px at 30% 10%, rgba(52,211,153,.10), transparent 60%),
+                radial-gradient(800px 600px at 80% 90%, rgba(59,108,246,.12), transparent 60%);
+    display: grid; place-items: center; overflow: hidden;
+  }
+  /* ── moldura de celular (só no computador) ── */
+  /* ── moldura de celular: Xiaomi 12T (tela plana 20:9, bordas finas, câmera em furo central) — só no computador ── */
+  .celular {
+    position: relative; width: 384px; height: min(846px, calc(100vh - 40px)); border-radius: 40px; padding: 6px;
+    background: #07080b; box-shadow: 0 0 0 2px #2c3038, 0 0 0 3px #15171c, 0 30px 80px rgba(0,0,0,.6);
+  }
+  .celular::before { /* botões de volume e liga/desliga no lado direito */
+    content: ""; position: absolute; right: -5px; top: 140px; width: 3px; height: 70px; border-radius: 0 3px 3px 0; background: #2c3038;
+    box-shadow: 0 96px 0 0 #2c3038;
+  }
+  .tela { position: relative; width: 100%; height: 100%; border-radius: 34px; overflow: hidden; background: var(--fundo); display: flex; flex-direction: column; }
+  .camera { position: absolute; top: 11px; left: 50%; width: 11px; height: 11px; margin-left: -5.5px; border-radius: 50%; background: #020305; box-shadow: 0 0 0 2px #0c0f15; z-index: 30; }
+  @media (max-width: 520px), (max-height: 560px) {
+    body { display: block; background: var(--fundo); }
+    .celular { width: 100%; height: 100%; height: 100dvh; border-radius: 0; padding: 0; background: none; box-shadow: none; }
+    .celular::before, .camera { display: none; }
+    .tela { border-radius: 0; }
+    .barra-status { display: none !important; }
+    .nav-android { display: none !important; }
+    .relatorio, .veu { bottom: 0 !important; }
+    .app, .relatorio { padding-top: env(safe-area-inset-top); }
+  }
+  .barra-status { height: 34px; flex: none; display: flex; align-items: center; justify-content: space-between; padding: 4px 26px 0; font-size: 13px; font-weight: 500; color: #e5e7eb; }
+  .barra-status .icones { display: flex; gap: 6px; align-items: center; }
+  /* barra de navegação de 3 botões do Android: só o voltar funciona */
+  .relatorio, .veu { bottom: 46px !important; }
+  .nav-android { height: 46px; flex: none; display: grid; grid-template-columns: repeat(3, 1fr); align-items: center; background: #05070c; }
+  .nav-android button { height: 46px; border: 0; background: none; color: #d6dbe4; display: grid; place-items: center; cursor: pointer; border-radius: 0; }
+  .nav-android button:active { background: rgba(255,255,255,.08); }
+  .nav-android button[aria-disabled="true"] { cursor: default; }
+  .nav-android button:focus-visible { outline: 2px solid var(--verde); outline-offset: -4px; }
+
+  /* ── tela principal (Tela() do Compose) ── */
+  .app { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 16px 16px 0; }
+  .cab { display: flex; align-items: center; }
+  .cab h1 { flex: 1; margin: 0; font-size: 26px; font-weight: 700; letter-spacing: 0; }
+  .txtbtn { background: none; border: 0; font: inherit; font-weight: 500; padding: 10px 12px; border-radius: 20px; cursor: pointer; }
+  .txtbtn:hover { background: rgba(255,255,255,.06); }
+  .txtbtn:active { background: rgba(255,255,255,.12); }
+  .txtbtn.parear { color: var(--cinza); font-size: 15px; } .txtbtn.relat { color: var(--verde); font-size: 16px; }
+  .resumo { color: var(--cinza); font-size: 15px; font-variant-numeric: tabular-nums; }
+  .demo { margin-top: 6px; align-self: flex-start; font-size: 11.5px; color: var(--cinza); border: 1px solid rgba(148,163,184,.25); border-radius: 999px; padding: 2px 9px; }
+  .alerta { font-size: 14px; font-weight: 600; margin-top: 6px; line-height: 1.3; animation: surge .25s ease-out; }
+  .erro { color: var(--vermelho); font-size: 13px; margin-top: 6px; }
+  @keyframes surge { from { opacity: 0; transform: translateY(-3px); } to { opacity: 1; transform: none; } }
+  .lista { flex: 1; min-height: 0; overflow-y: auto; margin-top: 12px; padding-bottom: 16px; display: flex; flex-direction: column; gap: 10px; scrollbar-width: none; }
+  .lista::-webkit-scrollbar { display: none; }
+  .card { background: var(--cartao); border-radius: 14px; padding: 16px; display: flex; align-items: center; }
+  .ponto { width: 10px; height: 10px; border-radius: 50%; flex: none; transition: background .2s; }
+  .info { flex: 1; min-width: 0; padding-left: 12px; }
+  .nome { font-size: 18px; font-weight: 600; line-height: 1.35; }
+  .linha { font-size: 14px; color: var(--cinza); font-variant-numeric: tabular-nums; line-height: 1.4; }
+  /* Switch do Material 3 */
+  .sw { position: relative; width: 52px; height: 32px; flex: none; margin-left: 8px; border-radius: 16px; border: 2px solid var(--m3-outline); background: var(--m3-sv);
+    cursor: pointer; padding: 0; transition: background .2s, border-color .2s; }
+  .sw::after { content: ""; position: absolute; top: 50%; left: 6px; width: 16px; height: 16px; margin-top: -8px; border-radius: 50%; background: var(--m3-outline);
+    transition: left .2s cubic-bezier(.2,0,0,1), width .2s, height .2s, margin .2s, background .2s; }
+  .sw[aria-checked="true"] { background: var(--m3-primary); border-color: var(--m3-primary); }
+  .sw[aria-checked="true"]::after { left: 22px; width: 24px; height: 24px; margin-top: -12px; background: var(--m3-on-primary); }
+  .sw:hover::before { content: ""; position: absolute; inset: -6px; border-radius: 22px; background: rgba(255,255,255,.04); }
+  .sw:disabled { opacity: .38; cursor: default; }
+  .sw:focus-visible { outline: 2px solid var(--m3-primary); outline-offset: 3px; }
+
+  /* ── diálogos (AlertDialog do Material 3) ── */
+  .veu { position: absolute; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: center; justify-content: center; z-index: 20; padding: 24px; }
+  .veu.aberto { display: flex; animation: aparece .15s ease-out; }
+  @keyframes aparece { from { opacity: 0; } to { opacity: 1; } }
+  .dialogo { background: var(--m3-dialogo); border-radius: 28px; padding: 24px; width: 100%; max-width: 312px; color: var(--m3-on-sv); animation: cresce .2s cubic-bezier(.2,0,0,1); }
+  @keyframes cresce { from { transform: scale(.92); opacity: 0; } to { transform: none; opacity: 1; } }
+  .dialogo h2 { margin: 0 0 16px; font-size: 24px; font-weight: 400; color: var(--m3-on-surface); line-height: 1.3; }
+  .dialogo p { margin: 0; font-size: 14px; line-height: 1.45; }
+  .dialogo .codigo { font-size: 38px; font-weight: 700; color: var(--verde); margin: 12px 0; letter-spacing: .02em; }
+  .dialogo .peq { color: var(--cinza); font-size: 13px; }
+  .acoes { display: flex; justify-content: flex-end; gap: 8px; margin-top: 24px; }
+  .acoes button { background: none; border: 0; color: var(--m3-primary); font: 500 14px Roboto, "Segoe UI", sans-serif; padding: 10px 12px; border-radius: 20px; cursor: pointer; }
+  .acoes button:hover { background: rgba(208,188,255,.08); }
+
+  /* ── relatório (TelaPainel: WebView com o painel) ── */
+  .relatorio { position: absolute; inset: 0; background: #0E1420; display: none; flex-direction: column; z-index: 10; }
+  .relatorio.aberto { display: flex; animation: entra .22s cubic-bezier(.2,0,0,1); }
+  @keyframes entra { from { transform: translateX(30px); opacity: 0; } to { transform: none; opacity: 1; } }
+  .relatorio .voltar { padding: 0 8px; flex: none; }
+  .relatorio .voltar button { color: var(--verde); font-size: 16px; }
+  .relatorio iframe { flex: 1; border: 0; width: 100%; background: #0E1420; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  /* fechar a demonstração (volta para Meus Projetos) */
+  .fechar-demo { position: fixed; top: 16px; right: 16px; z-index: 50; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.14);
+    background: rgba(21,31,51,.85); color: #cbd5e1; display: grid; place-items: center; cursor: pointer; transition: background .15s, color .15s; }
+  .fechar-demo:hover { background: #c42b1c; color: #fff; border-color: #c42b1c; }
+  .fechar-demo:focus-visible { outline: 2px solid var(--verde); outline-offset: 2px; }
+  @media (max-width: 520px), (max-height: 560px) {
+    .fechar-demo { top: auto; bottom: calc(14px + env(safe-area-inset-bottom)); right: 14px; width: 36px; height: 36px; opacity: .8; }
+  }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<button class="fechar-demo" data-janela="fechar" title="Fechar a demonstração e voltar para Meus Projetos" aria-label="Fechar a demonstração">
+  <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+</button>
+<div class="celular">
+  <div class="tela" id="tela">
+    <div class="camera" aria-hidden="true"></div>
+    <div class="barra-status" aria-hidden="true">
+      <span id="hora">--:--</span>
+      <span class="icones">
+        <svg width="16" height="12" viewBox="0 0 16 12"><path fill="#e5e7eb" d="M8 11.5 0.6 3.9a10.5 10.5 0 0 1 14.8 0z"/></svg>
+        <svg width="15" height="12" viewBox="0 0 15 12"><path fill="#e5e7eb" d="M1 11h2V8H1zm3.5 0h2V6h-2zM8 11h2V3.5H8zm3.5 0h2V1h-2z"/></svg>
+        <svg width="24" height="12" viewBox="0 0 24 12"><rect x=".5" y=".5" width="20" height="11" rx="3" fill="none" stroke="#e5e7eb" opacity=".6"/><rect x="2" y="2" width="14" height="8" rx="1.6" fill="#e5e7eb"/><rect x="21.5" y="4" width="2" height="4" rx="1" fill="#e5e7eb" opacity=".6"/></svg>
+      </span>
+    </div>
+
+    <main class="app" id="app">
+      <div class="cab">
+        <h1>Tomadas</h1>
+        <button class="txtbtn parear" id="btParear">Parear</button>
+        <button class="txtbtn relat" id="btRelatorio">Relatório</button>
+      </div>
+      <div class="resumo" id="resumo">Conectando…</div>
+      <div class="demo">Demonstração · dados fictícios</div>
+      <div id="avisos" aria-live="polite"></div>
+      <div class="lista" id="lista"></div>
+    </main>
+
+    <section class="relatorio" id="relatorio" aria-label="Relatório de consumo">
+      <iframe id="quadro" title="Relatório de consumo"></iframe>
+    </section>
+
+    <div class="veu" id="veu" role="dialog" aria-modal="true"><div class="dialogo" id="dialogo"></div></div>
+    <nav class="nav-android" aria-label="Botões do celular">
+      <button type="button" id="navVoltar" aria-label="Voltar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M17 4 6 12l11 8z"/></svg></button>
+      <button type="button" aria-label="Tela inicial (sem função na demonstração)" aria-disabled="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/></svg></button>
+      <button type="button" aria-label="Aplicativos abertos (sem função na demonstração)" aria-disabled="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="2"/></svg></button>
+    </nav>
+  </div>
+</div>
+
+<script src="janela-demo.js"></script>
+<script src="arrastar-rolar.js"></script>
+<script src="sim.js"></script>
+<script>
+'use strict';
+const sim = SimTomadas.criar();
+const $ = (id) => document.getElementById(id);
+// como o String.format do Kotlin: vírgula decimal e sem separador de milhar
+const br = (n, c) => n.toLocaleString('pt-BR', { minimumFractionDigits: c, maximumFractionDigits: c, useGrouping: false });
+let estado = null, ocupado = null, erro = null;
+const cartoes = new Map();
+
+function duracao(ms) { const s = Math.max(1, Math.floor(ms / 1000)); return s < 90 ? s + ' s' : s < 5400 ? Math.floor(s / 60) + ' min' : Math.floor(s / 3600) + ' h ' + Math.floor(s % 3600 / 60) + ' min'; }
+
+function desenhar() {
+  const d = estado; if (!d) return;
+  const totalW = d.tomadas.reduce((s, t) => s + t.w, 0), hoje = d.tomadas.reduce((s, t) => s + t.hojeWh, 0);
+  $('resumo').textContent = `Agora: ${br(totalW, 0)} W  •  Hoje: ${br(hoje / 1000, 2)} kWh  •  R$ ${br(hoje / 1000 * d.tarifa, 2)}`;
+
+  const av = $('avisos'); const chave = (erro || '') + d.alertas.map((a) => a.chave + a.msg).join('|');
+  if (av.dataset.k !== chave) {
+    av.dataset.k = chave; av.textContent = '';
+    if (erro) { const e = document.createElement('div'); e.className = 'erro'; e.textContent = erro; av.append(e); }
+    d.alertas.forEach((a) => {
+      const e = document.createElement('div'); e.className = 'alerta';
+      e.style.color = a.nivel === 'alto' ? 'var(--vermelho)' : a.nivel === 'info' ? 'var(--verde)' : 'var(--ambar)';
+      e.textContent = '⚠ ' + a.msg; av.append(e);
+    });
+  }
+
+  d.tomadas.forEach((t) => {
+    let c = cartoes.get(t.id);
+    if (!c) {
+      const el = document.createElement('div'); el.className = 'card';
+      el.innerHTML = '<span class="ponto"></span><div class="info"><div class="nome"></div><div class="linha"></div></div><button class="sw" role="switch"></button>';
+      c = { el, ponto: el.querySelector('.ponto'), nome: el.querySelector('.nome'), linha: el.querySelector('.linha'), sw: el.querySelector('.sw') };
+      c.sw.addEventListener('click', () => { const t2 = estado.tomadas.find((x) => x.id === t.id); if (!t2.ligada) mandar(t2, true); else confirmar(t2); });
+      cartoes.set(t.id, c); $('lista').append(el);
+    }
+    const online = t.online, cx = t.conexao || {};
+    const reconectando = !online && cx.estado === 'reconectando';
+    const corFora = reconectando ? 'var(--ambar)' : 'var(--vermelho)';
+    const textoFora = reconectando ? `Reconectando… (${cx.tentativas || 0} tentativas)` : cx.foraDesde > 0 ? 'Fora há ' + duracao(Date.now() - cx.foraDesde) + ' — o coletor continua tentando' : 'Sem resposta';
+    c.ponto.style.background = !online ? corFora : t.ligada ? 'var(--verde)' : 'var(--cinza)';
+    c.nome.textContent = t.nome.replace(/\.+$/, '');
+    c.linha.textContent = !online ? textoFora : `${br(t.w, 1)} W  •  hoje ${br(t.hojeWh / 1000, 2)} kWh  •  R$ ${br(t.hojeWh / 1000 * d.tarifa, 2)}`;
+    c.linha.style.color = online ? 'var(--cinza)' : corFora;
+    c.sw.setAttribute('aria-checked', String(t.ligada));
+    c.sw.setAttribute('aria-label', (t.ligada ? 'Desligar ' : 'Ligar ') + t.nome);
+    c.sw.disabled = !online || ocupado === t.id;
+  });
+}
+
+function mandar(t, ligar) {
+  ocupado = t.id; desenhar();
+  setTimeout(() => {   // simula a ida e volta até o coletor
+    try { estado = sim.ligar(t.id, ligar); erro = null; }
+    catch (e) { erro = `Não deu para ${ligar ? 'ligar' : 'desligar'}: ${e.message}`; }
+    ocupado = null; desenhar();
+  }, 450);
+}
+
+// ── diálogos ──
+function abrirDialogo(html, acoes) {
+  const dl = $('dialogo'); dl.innerHTML = html;
+  const barra = document.createElement('div'); barra.className = 'acoes';
+  acoes.forEach(([txt, f]) => { const b = document.createElement('button'); b.textContent = txt; b.onclick = () => { fecharDialogo(); f && f(); }; barra.append(b); });
+  dl.append(barra); $('veu').classList.add('aberto'); barra.lastChild.focus();
+}
+function fecharDialogo() { $('veu').classList.remove('aberto'); }
+$('veu').addEventListener('click', (e) => { if (e.target === $('veu')) fecharDialogo(); });
+addEventListener('keydown', (e) => { if (e.key === 'Escape') { if ($('veu').classList.contains('aberto')) fecharDialogo(); else if ($('relatorio').classList.contains('aberto')) fecharRelatorio(); } });
+const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function confirmar(t) {
+  abrirDialogo(`<h2>Desligar ${esc(t.nome.replace(/\.+$/, ''))}?</h2><p>A tomada corta a energia do aparelho ligado nela.</p>`,
+    [['Cancelar'], ['Desligar', () => mandar(t, false)]]);
+}
+$('btParear').onclick = () => {
+  const c = sim.parearAbrir().codigo;
+  abrirDialogo(`<h2>Parear outro aparelho</h2><p>No aparelho novo, abra o app Tomadas e digite este código:</p>
+    <div class="codigo">${c.slice(0, 3)} ${c.slice(3)}</div><p class="peq">Vale por 10 minutos e uma vez só. O aparelho novo precisa estar no Wi-Fi de casa.</p>`, [['Fechar']]);
+};
+
+// ── relatório: painel dentro de um quadro, ligado ao mesmo simulador por postMessage ──
+const quadro = $('quadro');
+addEventListener('message', (e) => {
+  if (e.source !== quadro.contentWindow) return;
+  const m = e.data || {};
+  if (m.demoTomadas === 'ola') e.source.postMessage({ demoTomadas: 'ola' }, '*');
+  else if (m.demoTomadas === 'chamar') {
+    let r;
+    try { r = { resultado: sim[m.metodo](...(m.args || [])) }; } catch (x) { r = { erro: x.message }; }
+    e.source.postMessage(Object.assign({ demoTomadas: 'resposta', id: m.id }, r), '*');
+  }
+});
+sim.aoMudar((d) => { if ($('relatorio').classList.contains('aberto') && quadro.contentWindow) quadro.contentWindow.postMessage({ demoTomadas: 'estado', estado: d }, '*'); });
+$('btRelatorio').onclick = () => { $('relatorio').classList.add('aberto'); quadro.src = 'relatorio.html'; };
+function fecharRelatorio() { $('relatorio').classList.remove('aberto'); quadro.src = 'about:blank'; }
+
+// botão voltar do celular: fecha o diálogo aberto; senão fecha o relatório
+$('navVoltar').onclick = () => { if ($('veu').classList.contains('aberto')) fecharDialogo(); else if ($('relatorio').classList.contains('aberto')) fecharRelatorio(); };
+// rolagem por arraste também dentro do relatório
+quadro.addEventListener('load', () => { try { const d = quadro.contentDocument; if (!d || !d.head) return; const sc = d.createElement('script'); sc.src = 'arrastar-rolar.js'; d.head.appendChild(sc); } catch (e) { /* ignora */ } });
+
+// ── tempo real: a tela pede o estado a cada 2 s no app; aqui o simulador avisa a cada segundo ──
+sim.aoMudar((d) => { estado = d; desenhar(); });
+estado = sim.estado(); desenhar();
+function relogio() { const d = new Date(); $('hora').textContent = String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); }
+relogio(); setInterval(relogio, 5000);
+if (new URLSearchParams(location.search).has('relatorio')) $('btRelatorio').click();
+</script>
+</body>
+</html>

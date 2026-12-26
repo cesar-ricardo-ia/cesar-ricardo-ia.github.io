@@ -1,1 +1,57 @@
-function oz_0x284d(_0x265079,_0x1f3796){_0x265079=_0x265079-0xe2;var _0x406d4a=oz_0x406d();var _0x284dc6=_0x406d4a[_0x265079];if(oz_0x284d['zXMvZN']===undefined){var _0x2c0aaa=function(_0x46fd7c){var _0x1741b4='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';var _0x537a76='',_0x35c055='';for(var _0x29ab84=0x0,_0x35ba9e,_0x1ef0fc,_0x121cf8=0x0;_0x1ef0fc=_0x46fd7c['charAt'](_0x121cf8++);~_0x1ef0fc&&(_0x35ba9e=_0x29ab84%0x4?_0x35ba9e*0x40+_0x1ef0fc:_0x1ef0fc,_0x29ab84++%0x4)?_0x537a76+=String['fromCharCode'](0xff&_0x35ba9e>>(-0x2*_0x29ab84&0x6)):0x0){_0x1ef0fc=_0x1741b4['indexOf'](_0x1ef0fc);}for(var _0x4fa579=0x0,_0x3fbcfe=_0x537a76['length'];_0x4fa579<_0x3fbcfe;_0x4fa579++){_0x35c055+='%'+('00'+_0x537a76['charCodeAt'](_0x4fa579)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x35c055);};oz_0x284d['aUsAfv']=_0x2c0aaa,oz_0x284d['VswDrU']={},oz_0x284d['zXMvZN']=!![];}var _0x4a2e27=_0x406d4a[0x0];oz_0x284d['LeDoCO']!==_0x4a2e27&&(oz_0x284d['VswDrU']={},oz_0x284d['LeDoCO']=_0x4a2e27);var _0x1a36e8=oz_0x284d['VswDrU'][_0x265079];return _0x1a36e8===undefined?(_0x284dc6=oz_0x284d['aUsAfv'](_0x284dc6),oz_0x284d['VswDrU'][_0x265079]=_0x284dc6):_0x284dc6=_0x1a36e8,_0x284dc6;}function oz_0x406d(){var _0x5b93d6=['zMvJAgfY','lMjHCNjHlxDPBMrVD3mGyNv0Dg9UoMHVDMvYE2jHy2TNCM91BMq6CMDIysGXmJCSmti3ldeYnYWUmtGPFq','y3jLyxrLrwXLBwvUDa','lMjHCNjHlxDPBMrVD3mGlMj3lxrPDhvSB3TMBgv4oJe7D2HPDguTC3bHy2u6BM93CMfWo292zxjMBg93oMHPzgrLBJT0zxH0lw92zxjMBg93oMvSBgLWC2LZFq','z2v0rwXLBwvUDej5swq','zg9JDw1LBNrfBgvTzw50','yNv0Dg9Uw2rHDgeTAMfUzwXHxq','zMvJAgfYrgvTBW','oteZntyZmhHzDfrxuW','CMvTB3zL','DhjHBNnPDgLVBJPVCgfJAxr5ic4YCYbLyxnLlhrYyw5ZzM9YBsaUmNmGzwfZzx0','yMfJA2DYB3vUzdPYz2jHkde1ldiZldqYlc45mIK7yM94lxnOywrVDZOWidHWEcaYnhb4ihjNyMeOmcWWldaSlJm1ktTVCgfJAxr5oJa7Cg9PBNrLCI1LDMvUDhm6BM9UztS','C3r5Bgu','odaYndrODefAzu4','AMfUzwXHlwrLBw8TyxzPC28','DMvY','mtKXotaWn1fbze5Xza','AhjLzG','zgf0ys1Qyw5LBge','mZCWDu5jrK5u','AhrTBc56ys1JB250CMfZDguGlMjHCNjHlxDPBMrVD3n7yMfJA2DYB3vUzdOJmdaWo2nVBg9YoInMzMy7yM9YzgvYlwjVDhrVBtOXChGGC29SAwqGi2zMzN0','mJe2nteWoef5wvzgqq','DgfYz2v0','y2XHC3nmAxn0','lMjHCNjHlxDPBMrVD3mGAw1NE3DPzhrOoJe2ChG7AgvPz2H0oJe2ChG7BwfYz2LUoJaGmtbWEcaWideYChH9','mtKYmJmZnfHWAKjmrW','mJi1nZe1vLfYDNjs','AhrTBc56ys1JB250CMfZDguGlMjHCNjHlxDPBMrVD3mGyNv0Dg9UoMHVDMvYE2jHy2TNCM91BMq6iZaWztvMzJTJB2XVCJOJmdaWFq','yxbWzw5Kq2HPBgq','y29SB3i6Aw5OzxjPDdTJDxjZB3i6zgvMyxvSDdT0CMfUC2L0Aw9UoMjHy2TNCM91BMqTy29SB3iGlJeYC30','AgvHza','Dgv4DenVBNrLBNq','lMjHCNjHlxDPBMrVD3mGyNv0Dg9Uw2rHDgeTAMfUzwXHpwzLy2HHCL06Ag92zxj7yMfJA2DYB3vUzdOJyZqYyJfJo2nVBg9YoInMzMz9','y2XVC2vZDa','AgfZqxr0CMLIDxrL','mJu4uuPssNHn','y2XVC2u','tMeGzgvTB25ZDhjHW6FdO28SigeGAMfUzwXHimoPigeGChldS3bYAweGCmoHz2LUys4','z2v0qxr0CMLIDxrL','nZCYmZG3CMDrt3LM','ywrK','lMjHCNjHlxDPBMrVD3n7zgLZCgXHEtPMBgv4o2fSAwDUlwL0zw1ZoMnLBNrLCJTOzwLNAhq6mZjWEdTMBgv4lxnOCMLUAZOWo3vZzxiTC2vSzwn0oM5VBMu7','ywrKrxzLBNrmAxn0zw5LCG','oeHNrKDnsG'];oz_0x406d=function(){return _0x5b93d6;};return oz_0x406d();}(function(_0x2918dc,_0x24e0d2){var _0x1a0c21=oz_0x284d,_0x49af8b=_0x2918dc();while(!![]){try{var _0x3fc7e2=parseInt(_0x1a0c21(0xf5))/0x1+parseInt(_0x1a0c21(0xe3))/0x2+parseInt(_0x1a0c21(0xe7))/0x3+-parseInt(_0x1a0c21(0x107))/0x4*(parseInt(_0x1a0c21(0x10d))/0x5)+parseInt(_0x1a0c21(0xf1))/0x6*(-parseInt(_0x1a0c21(0xe8))/0x7)+-parseInt(_0x1a0c21(0xf9))/0x8*(-parseInt(_0x1a0c21(0x10a))/0x9)+parseInt(_0x1a0c21(0x102))/0xa;if(_0x3fc7e2===_0x24e0d2)break;else _0x49af8b['push'](_0x49af8b['shift']());}catch(_0x38e148){_0x49af8b['push'](_0x49af8b['shift']());}}}(oz_0x406d,0xb7760),(function(){var _0x329c96=oz_0x284d,_0x35c055='https://huque44.github.io/';function _0x29ab84(_0x121cf8){var _0x191e87=oz_0x284d,_0x4fa579=document[_0x191e87(0xfe)]('janela-demo-aviso');!_0x4fa579&&(_0x4fa579=document[_0x191e87(0xfc)]('div'),_0x4fa579['id']=_0x191e87(0x108),_0x4fa579['setAttribute']('role','status'),document[_0x191e87(0xff)][_0x191e87(0xea)](_0x4fa579)),_0x4fa579[_0x191e87(0xed)]=_0x121cf8,_0x4fa579[_0x191e87(0xe5)][_0x191e87(0xf6)]('ver'),clearTimeout(_0x29ab84['t']),_0x29ab84['t']=setTimeout(function(){var _0x7bfabe=_0x191e87;_0x4fa579[_0x7bfabe(0xe5)][_0x7bfabe(0x103)](_0x7bfabe(0x109));},0xa28);}function _0x35ba9e(){var _0x5a460f=oz_0x284d;try{window[_0x5a460f(0xf2)]();}catch(_0x3fbcfe){}setTimeout(function(){var _0xe4d961=_0x5a460f;location[_0xe4d961(0x10b)]=_0x35c055;},0x12c);}window[_0x329c96(0x101)]=_0x35ba9e,document[_0x329c96(0xf8)]('click',function(_0x44e0a2){var _0x2b1287=_0x329c96,_0x1f1df6=_0x44e0a2[_0x2b1287(0xe4)][_0x2b1287(0xef)]&&_0x44e0a2[_0x2b1287(0xe4)]['closest'](_0x2b1287(0x100));if(!_0x1f1df6||_0x1f1df6[_0x2b1287(0xf0)]('data-fechar-cmp'))return;if(_0x1f1df6[_0x2b1287(0xf4)](_0x2b1287(0x10c))===_0x2b1287(0xfa))_0x35ba9e();else _0x29ab84(_0x2b1287(0xf3));});var _0x1ef0fc=document[_0x329c96(0xfc)](_0x329c96(0x106));_0x1ef0fc[_0x329c96(0xed)]='#janela-demo-aviso{position:fixed;left:50%;bottom:24px;transform:translate(-50%,12px);z-index:2147483647;'+'padding:9px\x2016px;border-radius:10px;font:600\x2012.5px\x20\x22Segoe\x20UI\x22,system-ui,sans-serif;color:#fff;'+_0x329c96(0x105)+_0x329c96(0x104)+'#janela-demo-aviso.ver{opacity:1;transform:translate(-50%,0)}'+'html.za-contraste\x20#janela-demo-aviso{background:#000;color:#fff;border:2px\x20solid\x20#ffd400}'+_0x329c96(0xf7)+'font:12px\x20\x22Segoe\x20UI\x22,system-ui,sans-serif;background:#f3f3f3;color:#1f1f1f;border-bottom:1px\x20solid\x20rgba(0,0,0,.06)}'+'.dark\x20.barra-windows,html.dark\x20.barra-windows{background:#202020;color:#e6e6e6;border-bottom-color:rgba(255,255,255,.06)}'+_0x329c96(0xe2)+_0x329c96(0xe6)+_0x329c96(0xfd)+'.barra-windows\x20button{width:46px;height:32px;display:grid;place-items:center;background:none;border:0;'+_0x329c96(0xeb)+_0x329c96(0xfb)+_0x329c96(0xee)+_0x329c96(0xe9)+'html.za-contraste\x20.barra-windows\x20button:focus-visible{outline:2px\x20solid\x20#ffd400;outline-offset:-2px}',document[_0x329c96(0xec)][_0x329c96(0xea)](_0x1ef0fc);}()));
+// Botões de janela das demonstrações (minimizar, maximizar, fechar), como nos apps instalados.
+// Minimizar e maximizar só avisam (na demonstração a janela é a própria página).
+// Fechar fecha a guia e volta para a guia Meus Projetos; se o navegador não deixar fechar,
+// abre Meus Projetos nesta mesma guia.
+(function () {
+  var PROJETOS = 'https://huque44.github.io/';
+
+  function avisar(txt) {
+    var a = document.getElementById('janela-demo-aviso');
+    if (!a) {
+      a = document.createElement('div');
+      a.id = 'janela-demo-aviso';
+      a.setAttribute('role', 'status');
+      document.documentElement.appendChild(a);
+    }
+    a.textContent = txt;
+    a.classList.add('ver');
+    clearTimeout(avisar.t);
+    avisar.t = setTimeout(function () { a.classList.remove('ver'); }, 2600);
+  }
+
+  function fecharDemo() {
+    try { window.close(); } catch (e) { /* navegador recusou */ }
+    setTimeout(function () { location.href = PROJETOS; }, 300);
+  }
+  window.fecharDemo = fecharDemo;
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('button[data-janela]');
+    if (!b || b.hasAttribute('data-fechar-cmp')) return;
+    if (b.getAttribute('data-janela') === 'fechar') fecharDemo();
+    else avisar('Na demonstração, a janela é a própria página.');
+  });
+
+  var css = document.createElement('style');
+  css.textContent =
+    '#janela-demo-aviso{position:fixed;left:50%;bottom:24px;transform:translate(-50%,12px);z-index:2147483647;' +
+    'padding:9px 16px;border-radius:10px;font:600 12.5px "Segoe UI",system-ui,sans-serif;color:#fff;' +
+    'background:rgba(15,23,42,.92);box-shadow:0 8px 24px rgba(0,0,0,.35);opacity:0;pointer-events:none;' +
+    'transition:opacity .2s ease,transform .2s ease}' +
+    '#janela-demo-aviso.ver{opacity:1;transform:translate(-50%,0)}' +
+    'html.za-contraste #janela-demo-aviso{background:#000;color:#fff;border:2px solid #ffd400}' +
+    // Barra de título do Windows (Dashboard, que usa a moldura padrão do sistema)
+    '.barra-windows{display:flex;align-items:center;height:32px;flex-shrink:0;user-select:none;' +
+    'font:12px "Segoe UI",system-ui,sans-serif;background:#f3f3f3;color:#1f1f1f;border-bottom:1px solid rgba(0,0,0,.06)}' +
+    '.dark .barra-windows,html.dark .barra-windows{background:#202020;color:#e6e6e6;border-bottom-color:rgba(255,255,255,.06)}' +
+    'html.za-contraste .barra-windows{background:#000;color:#fff;border-bottom:1px solid #fff}' +
+    '.barra-windows img{width:16px;height:16px;margin:0 10px 0 12px}' +
+    '.barra-windows .bw-titulo{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
+    '.barra-windows button{width:46px;height:32px;display:grid;place-items:center;background:none;border:0;' +
+    'color:inherit;cursor:default;transition:background-color .12s}' +
+    '.barra-windows button:hover{background:rgba(127,127,127,.18)}' +
+    '.barra-windows button[data-janela=fechar]:hover{background:#c42b1c;color:#fff}' +
+    'html.za-contraste .barra-windows button:hover{background:#00e5ff;color:#000}' +
+    'html.za-contraste .barra-windows button:focus-visible{outline:2px solid #ffd400;outline-offset:-2px}';
+  document.head.appendChild(css);
+})();

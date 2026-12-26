@@ -1,1 +1,39 @@
-function og_0xab5f(){const _0x23d2cc=['l2DHC3rVCW','BM90AwzPy2f0Aw9Uy2XPy2S','nJy0wK9bt3vj','zM9JDxm','ntG1ndyWmgXrD0fewq','BM90AwzPy2f0Aw9U','nZvwqvv2EMm','AhjLzG','zML4yxi','B3jPz2LU','mtiZnJG4B0nKt3fo','DxjS','DgfN','ywrKrxzLBNrmAxn0zw5LCG','ohL5yujnAq','nJmYodCWAMfVBe5W','BMf2AwDHDgu','l2LJB25Zl2LJB24TmtKYlNbUzW','mtG3odC3mZz5sNDcv2u','nZGYmZaZouvxCxrYyW','y2XPzw50CW','mty2mJmWsgHkthbk','zgf0yq','ANnVBG','B3bLBLDPBMrVDW','y2XVC2u','ntK5muDuEKnfCa','DMvUy2LTzw50B3m','D2LUzg93','r2vYzw50zsbKzsbhyxn0B3m','DgL0DwXV','CMvNAxn0CMf0Aw9U','Bg9JyxrPB24','vM9JW6OGDgvTignVBNrHCYbWyxjHig9SAgfYlG','mJDdv1DxveS','y29YCg8','D2fPDfvUDgLS'];og_0xab5f=function(){return _0x23d2cc;};return og_0xab5f();}const og_0x445848=og_0x3e8e;function og_0x3e8e(_0x5e62bc,_0xa96d97){_0x5e62bc=_0x5e62bc-0x110;const _0xab5f25=og_0xab5f();let _0x3e8e8a=_0xab5f25[_0x5e62bc];if(og_0x3e8e['lOhLUd']===undefined){var _0x5ecaaf=function(_0x71ee8b){const _0x4dd2fe='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x1efdd8='',_0x9a15bd='';for(let _0x22ea77=0x0,_0x4885ce,_0x19c973,_0x5ccf74=0x0;_0x19c973=_0x71ee8b['charAt'](_0x5ccf74++);~_0x19c973&&(_0x4885ce=_0x22ea77%0x4?_0x4885ce*0x40+_0x19c973:_0x19c973,_0x22ea77++%0x4)?_0x1efdd8+=String['fromCharCode'](0xff&_0x4885ce>>(-0x2*_0x22ea77&0x6)):0x0){_0x19c973=_0x4dd2fe['indexOf'](_0x19c973);}for(let _0x588d2d=0x0,_0x4d1228=_0x1efdd8['length'];_0x588d2d<_0x4d1228;_0x588d2d++){_0x9a15bd+='%'+('00'+_0x1efdd8['charCodeAt'](_0x588d2d)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x9a15bd);};og_0x3e8e['KgrxMn']=_0x5ecaaf,og_0x3e8e['xymjuh']={},og_0x3e8e['lOhLUd']=!![];}const _0x88e4e7=_0xab5f25[0x0];og_0x3e8e['yxHQDd']!==_0x88e4e7&&(og_0x3e8e['xymjuh']={},og_0x3e8e['yxHQDd']=_0x88e4e7);const _0x352425=og_0x3e8e['xymjuh'][_0x5e62bc];return _0x352425===undefined?(_0x3e8e8a=og_0x3e8e['KgrxMn'](_0x3e8e8a),og_0x3e8e['xymjuh'][_0x5e62bc]=_0x3e8e8a):_0x3e8e8a=_0x352425,_0x3e8e8a;}(function(_0x388679,_0x4bde85){const _0x3ae90c=og_0x3e8e,_0x595ddc=_0x388679();while(!![]){try{const _0x48db3d=-parseInt(_0x3ae90c(0x12f))/0x1*(parseInt(_0x3ae90c(0x133))/0x2)+-parseInt(_0x3ae90c(0x11a))/0x3*(-parseInt(_0x3ae90c(0x127))/0x4)+parseInt(_0x3ae90c(0x12b))/0x5*(parseInt(_0x3ae90c(0x115))/0x6)+parseInt(_0x3ae90c(0x113))/0x7+parseInt(_0x3ae90c(0x129))/0x8+parseInt(_0x3ae90c(0x122))/0x9*(parseInt(_0x3ae90c(0x134))/0xa)+-parseInt(_0x3ae90c(0x112))/0xb;if(_0x48db3d===_0x4bde85)break;else _0x595ddc['push'](_0x595ddc['shift']());}catch(_0x5538f0){_0x595ddc['push'](_0x595ddc['shift']());}}}(og_0xab5f,0x8e7bc),self[og_0x445848(0x132)]('push',_0x9a15bd=>{const _0x297f20=og_0x445848;let _0x22ea77={};try{_0x22ea77=_0x9a15bd['data']?_0x9a15bd['data'][_0x297f20(0x117)]():{};}catch{_0x22ea77={'corpo':_0x9a15bd['data']?_0x9a15bd[_0x297f20(0x116)]['text']():''};}const _0x4885ce=_0x22ea77[_0x297f20(0x11e)]||_0x297f20(0x11d),_0x19c973={'body':_0x22ea77[_0x297f20(0x123)]||_0x297f20(0x121),'icon':_0x297f20(0x111),'badge':_0x297f20(0x111),'tag':_0x22ea77[_0x297f20(0x131)]||_0x297f20(0x11b),'renotify':!![],'silent':![],'requireInteraction':!!_0x22ea77[_0x297f20(0x12d)],'vibrate':[0xc8,0x64,0xc8],'data':{'url':_0x22ea77[_0x297f20(0x130)]||'/gastos'}};_0x9a15bd['waitUntil'](self[_0x297f20(0x11f)]['showNotification'](_0x4885ce,_0x19c973));}),self[og_0x445848(0x132)](og_0x445848(0x126),_0x5ccf74=>{const _0x1abded=og_0x445848;_0x5ccf74[_0x1abded(0x12a)][_0x1abded(0x119)]();const _0x588d2d=new URL(_0x5ccf74[_0x1abded(0x12a)][_0x1abded(0x116)]?.['url']||_0x1abded(0x125),self['location'][_0x1abded(0x12e)])[_0x1abded(0x12c)];_0x5ccf74[_0x1abded(0x124)](((async()=>{const _0x42c2fc=_0x1abded,_0x4d1228=await self[_0x42c2fc(0x114)]['matchAll']({'type':_0x42c2fc(0x11c),'includeUncontrolled':!![]});for(const _0x5f03d0 of _0x4d1228){if(new URL(_0x5f03d0[_0x42c2fc(0x130)])[_0x42c2fc(0x12e)]===self[_0x42c2fc(0x120)][_0x42c2fc(0x12e)]){await _0x5f03d0[_0x42c2fc(0x128)]();if(_0x42c2fc(0x110)in _0x5f03d0)try{await _0x5f03d0[_0x42c2fc(0x110)](_0x588d2d);}catch{}return;}}await self[_0x42c2fc(0x114)][_0x42c2fc(0x118)](_0x588d2d);})()));}));
+/* Alertas de vencimento: recebe a notificação do servidor (mesmo com o app
+ * fechado) e mostra com o som padrão do sistema — Windows, Android ou iPhone
+ * (no iPhone só com o app instalado na tela de início). Carregado pelo service
+ * worker gerado pelo vite-plugin-pwa (workbox.importScripts). */
+
+self.addEventListener('push', (event) => {
+  let dados = {};
+  try { dados = event.data ? event.data.json() : {}; } catch { dados = { corpo: event.data ? event.data.text() : '' }; }
+
+  const titulo = dados.titulo || 'Gerente de Gastos';
+  const opcoes = {
+    body: dados.corpo || 'Você tem contas para olhar.',
+    icon: '/icons/icon-192.png',
+    badge: '/icons/icon-192.png',
+    tag: dados.tag || 'vencimentos',
+    renotify: true,          // toca o som de novo mesmo substituindo um aviso anterior
+    silent: false,           // usa o som de notificação do sistema
+    requireInteraction: !!dados.fixar, // no computador, fica na tela até clicar
+    vibrate: [200, 100, 200],
+    data: { url: dados.url || '/gastos' },
+  };
+  event.waitUntil(self.registration.showNotification(titulo, opcoes));
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const destino = new URL(event.notification.data?.url || '/gastos', self.location.origin).href;
+  event.waitUntil((async () => {
+    const janelas = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    for (const j of janelas) {
+      if (new URL(j.url).origin === self.location.origin) {
+        await j.focus();
+        if ('navigate' in j) { try { await j.navigate(destino); } catch { /* ignora */ } }
+        return;
+      }
+    }
+    await self.clients.openWindow(destino);
+  })());
+});

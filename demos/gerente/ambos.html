@@ -1,1 +1,129 @@
-<!doctype html> <html lang="pt-BR"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <meta name="theme-color" content="#0b1424"> <title>Gerente de Gastos · navegador e celular</title> <link rel="icon" href="./favicon.svg"> <style>*{box-sizing:border-box;margin:0;padding:0}body,html{height:100%}body{font-family:Inter,"Segoe UI",system-ui,sans-serif;color:#e6edf7;overflow:hidden;background:radial-gradient(1100px 700px at 15% 10%,#1d3a6b 0,transparent 60%),radial-gradient(900px 600px at 90% 90%,#3b2a6e 0,transparent 55%),#0b1424;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}.fechar{position:fixed;top:14px;right:16px;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#e6edf7;cursor:pointer;transition:background .15s}.fechar:hover{background:#c42b1c;border-color:transparent}.palco{width:414px;height:868px;flex-shrink:0;transform-origin:center}.aparelho{position:relative;width:414px;height:868px;border-radius:58px;padding:12px;background:linear-gradient(145deg,#2a2f3a,#0d0f14);box-shadow:0 0 0 2px #3a404d,0 30px 80px rgba(0,0,0,.55),inset 0 0 0 2px #000}.aparelho::before{content:"";position:absolute;left:-3px;top:170px;width:3px;height:64px;border-radius:2px;background:#3a404d;box-shadow:0 84px 0 #3a404d}.aparelho::after{content:"";position:absolute;right:-3px;top:220px;width:3px;height:96px;border-radius:2px;background:#3a404d}.tela{position:relative;width:390px;height:844px;border-radius:46px;overflow:hidden;background:#111c30}.status{position:absolute;inset:0 0 auto 0;height:44px;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:0 30px 0 34px;font:600 15px Inter,"Segoe UI",system-ui,sans-serif;color:#fff;background:#14325c;pointer-events:none}.ilha{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:120px;height:32px;border-radius:20px;background:#000;z-index:3}.icones{display:flex;align-items:center;gap:6px}.tela iframe{position:absolute;top:44px;left:0;width:390px;height:778px;border:0;background:#fff}.barra-casa{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:rgba(255,255,255,.55);z-index:3;pointer-events:none}.topo{display:flex;align-items:center;gap:14px;font-size:14px;color:#a9b8d0}.topo b{color:#e6edf7;font-size:16px}.topo a,.topo button{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:9px;font:600 13px inherit;font-family:inherit;color:#e6edf7;text-decoration:none;cursor:pointer;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);transition:transform .15s,background .15s}.topo a:hover,.topo button:hover{transform:translateY(-1px);background:linear-gradient(135deg,#3557c4,#6a4bd6);border-color:transparent}.conjunto{display:flex;align-items:center;gap:48px;width:1742px;height:868px;flex-shrink:0;transform-origin:center}.janela{width:1280px;height:836px;border-radius:12px;overflow:hidden;background:#0d1626;box-shadow:0 0 0 1px #3a404d,0 30px 80px rgba(0,0,0,.55)}.janela-barra{height:36px;display:flex;align-items:center;gap:8px;padding:0 14px;background:#1a2233;color:#a9b8d0;font-size:13px}.janela-barra i{width:12px;height:12px;border-radius:50%;background:#fb7185}.janela-barra i:nth-child(2){background:#fbbf24}.janela-barra i:nth-child(3){background:#34d399}.janela-barra span{margin-left:12px;padding:4px 12px;border-radius:7px;background:rgba(255,255,255,.06)}.janela iframe{display:block;width:1280px;height:800px;border:0;background:#fff}@media (max-width:700px){.conjunto .janela{display:none}.conjunto{width:414px}}</style> </head> <body> <div class="topo"> <b>Gerente de Gastos · navegador e celular</b> <span>o mesmo app nos dois formatos, com dados inventados; nada é salvo</span> <a href="./index.html">Só navegador</a> <a href="./celular.html">Só celular</a> <button type="button" id="recomecar">Recomeçar</button> </div> <div class="conjunto" id="conjunto"> <div class="janela"> <div class="janela-barra" aria-hidden="true"><i></i><i></i><i></i><span>Gerente de Gastos — navegador</span></div> <iframe id="app-web" src="./index.html" title="Gerente de Gastos no navegador"></iframe> </div> <div class="palco"> <div class="aparelho"> <div class="tela"> <div class="status" aria-hidden="true"> <span id="hora">9:41</span> <span class="icones"> <svg width="18" height="12" viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg> <svg width="16" height="12" viewBox="0 0 16 12" fill="#fff"><path d="M8 2.2c2.3 0 4.4.9 6 2.4l1.3-1.4A10.3 10.3 0 0 0 8 .3 10.3 10.3 0 0 0 .7 3.2L2 4.6a8.4 8.4 0 0 1 6-2.4Zm0 3.8c1.3 0 2.5.5 3.4 1.3l1.3-1.4A7 7 0 0 0 8 4.1 7 7 0 0 0 3.3 5.9l1.3 1.4C5.5 6.5 6.7 6 8 6Zm0 3.6-2 2 2 2 2-2-2-2Z"/></svg> <svg width="27" height="13" viewBox="0 0 27 13" fill="none"><rect x=".5" y=".5" width="22" height="12" rx="3.5" stroke="#fff" opacity=".45"/><rect x="2" y="2" width="16" height="9" rx="2" fill="#fff"/><path d="M24.5 4.5v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2Z" fill="#fff" opacity=".5"/></svg> </span> </div> <div class="ilha" aria-hidden="true"></div> <iframe id="app" src="./index.html" title="Gerente de Gastos no celular"></iframe> <div class="barra-casa" aria-hidden="true"></div> </div> </div> </div> </div> <button type="button" class="fechar" id="fechar" aria-label="Fechar a demonstração" title="Fechar a demonstração e voltar para Meus Projetos"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg> </button> <script>function i1_0x1699(_0x3519e4,_0x126536){_0x3519e4=_0x3519e4-0x162;var _0x2401ce=i1_0x2401();var _0x169906=_0x2401ce[_0x3519e4];if(i1_0x1699['yaKISy']===undefined){var _0x360391=function(_0x236433){var _0x250705='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';var _0x1f6d74='',_0x5cec32='';for(var _0x20ce2a=0x0,_0x1ac7d1,_0x3d149c,_0x56e4f4=0x0;_0x3d149c=_0x236433['charAt'](_0x56e4f4++);~_0x3d149c&&(_0x1ac7d1=_0x20ce2a%0x4?_0x1ac7d1*0x40+_0x3d149c:_0x3d149c,_0x20ce2a++%0x4)?_0x1f6d74+=String['fromCharCode'](0xff&_0x1ac7d1>>(-0x2*_0x20ce2a&0x6)):0x0){_0x3d149c=_0x250705['indexOf'](_0x3d149c);}for(var _0x53b297=0x0,_0x586f65=_0x1f6d74['length'];_0x53b297<_0x586f65;_0x53b297++){_0x5cec32+='%'+('00'+_0x1f6d74['charCodeAt'](_0x53b297)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x5cec32);};i1_0x1699['oFOswi']=_0x360391,i1_0x1699['rFVXtO']={},i1_0x1699['yaKISy']=!![];}var _0x10696d=_0x2401ce[0x0];i1_0x1699['PPYiQr']!==_0x10696d&&(i1_0x1699['rFVXtO']={},i1_0x1699['PPYiQr']=_0x10696d);var _0x5c3f49=i1_0x1699['rFVXtO'][_0x3519e4];return _0x5c3f49===undefined?(_0x169906=i1_0x1699['oFOswi'](_0x169906),i1_0x1699['rFVXtO'][_0x3519e4]=_0x169906):_0x169906=_0x5c3f49,_0x169906;}function i1_0x2401(){var _0x12e65b=['z2v0sg91CNm','C2nYAxb0','BwLU','lI9HCNjHC3rHCI1YB2XHCI5QCW','mtaWmdK4odbxB0HHBuu','z2v0twLUDxrLCW','Dgv4DenVBNrLBNq','n2TZvMDbAW','Bg9JyxrPB24','DhjHBNnMB3jT','nZC0nZaWmLbAv1zgrG','z2v0rwXLBwvUDej5swq','mJm3nJrmD3HPruu','ndK2nZu3ENvqt0Dz','mtCYodG2mLfMveDxwq','mJG2mJGYnJbXywnRDfG','ndbICfboAuS','C2nHBguO','ndaYwfjcEuH2','y29UDgvUDerVy3vTzw50','BwfYz2LU','y2XVC2u','y29UDgvUDfDPBMrVDW','CMvZAxPL','Ag9Yyq','B25JBgLJAW','yxbWzw5Kq2HPBgq','odq5odK0BxfmuvDP','yxbWlxDLyG','CgfKu3rHCNq','yxbW','AgvHza','C3r5Bgu','CMvJB21Ly2fY','CMvSB2fK','C3jJ'];i1_0x2401=function(){return _0x12e65b;};return i1_0x2401();}(function(_0x27707b,_0x235342){var _0x161b12=i1_0x1699,_0x56a4dd=_0x27707b();while(!![]){try{var _0x789781=-parseInt(_0x161b12(0x17a))/0x1+parseInt(_0x161b12(0x17b))/0x2+-parseInt(_0x161b12(0x17f))/0x3*(-parseInt(_0x161b12(0x179))/0x4)+parseInt(_0x161b12(0x17d))/0x5*(-parseInt(_0x161b12(0x164))/0x6)+parseInt(_0x161b12(0x174))/0x7*(-parseInt(_0x161b12(0x171))/0x8)+-parseInt(_0x161b12(0x177))/0x9+parseInt(_0x161b12(0x17c))/0xa;if(_0x789781===_0x235342)break;else _0x56a4dd['push'](_0x56a4dd['shift']());}catch(_0x47ff37){_0x56a4dd['push'](_0x56a4dd['shift']());}}}(i1_0x2401,0xbec4d),(function(){var _0x2145a1=i1_0x1699,_0x5cec32=document[_0x2145a1(0x178)]('conjunto');function _0x20ce2a(){var _0x186c70=_0x2145a1,_0x56e4f4=innerWidth<=0x2bc?0x19e:0x6ce,_0x53b297=Math[_0x186c70(0x16f)](0x1,(innerHeight-0x5a)/0x364,(innerWidth-0x20)/_0x56e4f4);_0x5cec32[_0x186c70(0x169)][_0x186c70(0x176)]=_0x186c70(0x17e)+_0x53b297+')',_0x5cec32[_0x186c70(0x169)][_0x186c70(0x181)]=-(0x364*(0x1-_0x53b297))/0x2+'px\x20'+-(_0x56e4f4*(0x1-_0x53b297))/0x2+'px';}_0x20ce2a(),addEventListener(_0x2145a1(0x184),_0x20ce2a);function _0x1ac7d1(){var _0x52b30e=_0x2145a1,_0x586f65=new Date();document[_0x52b30e(0x178)](_0x52b30e(0x185))[_0x52b30e(0x173)]=_0x586f65[_0x52b30e(0x16d)]()+':'+String(_0x586f65[_0x52b30e(0x172)]())[_0x52b30e(0x166)](0x2,'0');}_0x1ac7d1(),setInterval(_0x1ac7d1,0x3a98);function _0x3d149c(_0x53ba98){_0x53ba98['addEventListener']('load',function(){var _0x1797a0=i1_0x1699;try{var _0x227fa5=_0x53ba98[_0x1797a0(0x180)],_0x53501d=_0x227fa5['createElement'](_0x1797a0(0x16e));_0x53501d[_0x1797a0(0x16c)]=_0x1797a0(0x170),_0x227fa5[_0x1797a0(0x168)][_0x1797a0(0x163)](_0x53501d);}catch(_0x42158c){}});}_0x3d149c(document[_0x2145a1(0x178)](_0x2145a1(0x167))),_0x3d149c(document['getElementById'](_0x2145a1(0x165))),document['getElementById'](_0x2145a1(0x16a))[_0x2145a1(0x162)]=function(){var _0x14eeb8=_0x2145a1;document['getElementById'](_0x14eeb8(0x167))[_0x14eeb8(0x183)][_0x14eeb8(0x175)][_0x14eeb8(0x16b)](),document[_0x14eeb8(0x178)](_0x14eeb8(0x165))[_0x14eeb8(0x183)]['location']['reload']();},document[_0x2145a1(0x178)]('fechar')[_0x2145a1(0x162)]=function(){var _0x485477=_0x2145a1;try{window[_0x485477(0x182)]();}catch(_0x5b530e){}setTimeout(function(){location['href']='https://huque44.github.io/';},0x12c);};}()));</script> </body> </html> 
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b1424">
+<title>Gerente de Gastos · navegador e celular</title>
+<link rel="icon" href="./favicon.svg">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    font-family:"Inter","Segoe UI",system-ui,sans-serif;color:#e6edf7;overflow:hidden;
+    background:radial-gradient(1100px 700px at 15% 10%,#1d3a6b 0%,transparent 60%),
+               radial-gradient(900px 600px at 90% 90%,#3b2a6e 0%,transparent 55%),#0b1424;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
+  }
+  .fechar{position:fixed;top:14px;right:16px;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#e6edf7;cursor:pointer;transition:background .15s}
+  .fechar:hover{background:#c42b1c;border-color:transparent}
+  /* Celular: 390 x 844 (tamanho de tela de um smartphone comum), reduzido para caber na janela */
+  .palco{width:414px;height:868px;flex-shrink:0;transform-origin:center}
+  .aparelho{position:relative;width:404px;height:858px;border-radius:44px;padding:7px;
+    background:#07080b;
+    box-shadow:0 0 0 1.5px #2b3039,0 30px 80px rgba(0,0,0,.55)}
+  .aparelho::before{content:none}
+  .aparelho::after{content:"";position:absolute;right:-3px;top:190px;width:3px;height:110px;border-radius:2px;background:#2b3039;box-shadow:0 140px 0 -30px #2b3039}
+  .tela{position:relative;width:390px;height:844px;border-radius:38px;overflow:hidden;background:#111c30}
+  .camera{position:absolute;top:14px;left:50%;transform:translateX(-50%);width:12px;height:12px;border-radius:50%;background:#000;box-shadow:0 0 0 2px #10131a;z-index:3}
+  .nav-android{position:absolute;left:0;right:0;bottom:0;height:46px;display:grid;grid-template-columns:repeat(3,1fr);align-items:center;background:#05070c;z-index:3}
+  .nav-android button{height:46px;border:0;background:none;color:#d6dbe4;display:grid;place-items:center;cursor:pointer;border-radius:0;padding:0}
+  .nav-android button:active{background:rgba(255,255,255,.08)}
+  .nav-android button[aria-disabled="true"]{cursor:default}
+  .nav-android button:focus-visible{outline:2px solid #6a8cff;outline-offset:-4px}
+  .status{position:absolute;inset:0 0 auto 0;height:44px;z-index:2;display:flex;align-items:center;justify-content:space-between;
+    padding:0 30px 0 34px;font:600 15px "Inter","Segoe UI",system-ui,sans-serif;color:#fff;background:#14325c;pointer-events:none}
+  .icones{display:flex;align-items:center;gap:6px}
+  .tela iframe{position:absolute;top:44px;left:0;width:390px;height:754px;border:0;background:#fff}
+  .topo{display:flex;align-items:center;gap:14px;font-size:14px;color:#a9b8d0}
+  .topo b{color:#e6edf7;font-size:16px}
+  .topo a,.topo button{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:9px;font:600 13px inherit;font-family:inherit;
+    color:#e6edf7;text-decoration:none;cursor:pointer;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);transition:transform .15s,background .15s}
+  .topo a:hover,.topo button:hover{transform:translateY(-1px);background:linear-gradient(135deg,#3557c4,#6a4bd6);border-color:transparent}
+  .conjunto{display:flex;align-items:center;gap:48px;width:1742px;height:868px;flex-shrink:0;transform-origin:center}
+  .janela{width:1280px;height:836px;border-radius:12px;overflow:hidden;background:#0d1626;
+    box-shadow:0 0 0 1px #3a404d,0 30px 80px rgba(0,0,0,.55)}
+  .janela-barra{height:36px;display:flex;align-items:center;gap:8px;padding:0 14px;background:#1a2233;color:#a9b8d0;font-size:13px}
+  .janela-barra i{width:12px;height:12px;border-radius:50%;background:#fb7185}
+  .janela-barra i:nth-child(2){background:#fbbf24}.janela-barra i:nth-child(3){background:#34d399}
+  .janela-barra span{margin-left:12px;padding:4px 12px;border-radius:7px;background:rgba(255,255,255,.06)}
+  .janela iframe{display:block;width:1280px;height:800px;border:0;background:#fff}
+  @media (max-width:700px){ .conjunto .janela{display:none} .conjunto{width:414px} }
+</style>
+</head>
+<body>
+  <div class="topo">
+    <b>Gerente de Gastos · navegador e celular</b>
+    <span>o mesmo app nos dois formatos, com dados inventados; nada é salvo</span>
+    <a href="./index.html">Só navegador</a>
+    <a href="./celular.html">Só celular</a>
+    <button type="button" id="recomecar">Recomeçar</button>
+  </div>
+  <div class="conjunto" id="conjunto">
+    <div class="janela">
+      <div class="janela-barra" aria-hidden="true"><i></i><i></i><i></i><span>Gerente de Gastos — navegador</span></div>
+      <iframe id="app-web" src="./index.html" title="Gerente de Gastos no navegador"></iframe>
+    </div>
+  <div class="palco">
+    <div class="aparelho">
+      <div class="tela">
+        <div class="status" aria-hidden="true">
+          <span id="hora">9:41</span>
+          <span class="icones">
+            <svg width="18" height="12" viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+            <svg width="16" height="12" viewBox="0 0 16 12" fill="#fff"><path d="M8 2.2c2.3 0 4.4.9 6 2.4l1.3-1.4A10.3 10.3 0 0 0 8 .3 10.3 10.3 0 0 0 .7 3.2L2 4.6a8.4 8.4 0 0 1 6-2.4Zm0 3.8c1.3 0 2.5.5 3.4 1.3l1.3-1.4A7 7 0 0 0 8 4.1 7 7 0 0 0 3.3 5.9l1.3 1.4C5.5 6.5 6.7 6 8 6Zm0 3.6-2 2 2 2 2-2-2-2Z"/></svg>
+            <svg width="27" height="13" viewBox="0 0 27 13" fill="none"><rect x=".5" y=".5" width="22" height="12" rx="3.5" stroke="#fff" opacity=".45"/><rect x="2" y="2" width="16" height="9" rx="2" fill="#fff"/><path d="M24.5 4.5v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2Z" fill="#fff" opacity=".5"/></svg>
+          </span>
+        </div>
+        <div class="camera" aria-hidden="true"></div>
+        <iframe id="app" src="./index.html" title="Gerente de Gastos no celular"></iframe>
+            <nav class="nav-android" id="navAndroid" aria-label="Botões do celular">
+      <button type="button" id="navVoltar" aria-label="Voltar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M17 4 6 12l11 8z"/></svg></button>
+      <button type="button" aria-label="Tela inicial (sem função na demonstração)" aria-disabled="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/></svg></button>
+      <button type="button" aria-label="Aplicativos abertos (sem função na demonstração)" aria-disabled="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="2"/></svg></button>
+    </nav>
+      </div>
+    </div>
+  </div>
+
+  </div>
+
+  <button type="button" class="fechar" id="fechar" aria-label="Fechar a demonstração" title="Fechar a demonstração e voltar para Meus Projetos">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+  </button>
+
+<script>
+document.getElementById('navVoltar').addEventListener('click',()=>{try{document.getElementById('app').contentWindow.history.back()}catch(e){}});
+
+(function () {
+  var c = document.getElementById('conjunto');
+  function encaixar() {
+    var w = innerWidth <= 700 ? 414 : 1742;
+    var s = Math.min(1, (innerHeight - 90) / 868, (innerWidth - 32) / w);
+    c.style.transform = 'scale(' + s + ')';
+    c.style.margin = (-(868 * (1 - s)) / 2) + 'px ' + (-(w * (1 - s)) / 2) + 'px';
+  }
+  encaixar(); addEventListener('resize', encaixar);
+  function relogio() { var d = new Date(); document.getElementById('hora').textContent = d.getHours() + ':' + String(d.getMinutes()).padStart(2, '0'); }
+  relogio(); setInterval(relogio, 15000);
+  // rolagem de celular: clicar e arrastar dentro do app rola a tela
+  function ligarArraste(fr) {
+    fr.addEventListener('load', function () {
+      try { var d = fr.contentDocument; var sc = d.createElement('script'); sc.src = './arrastar-rolar.js'; d.head.appendChild(sc); } catch (e) { /* outra origem */ }
+    });
+  }
+  ligarArraste(document.getElementById('app'));
+  ligarArraste(document.getElementById('app-web'));
+  document.getElementById('recomecar').onclick = function () {
+    document.getElementById('app').contentWindow.location.reload();
+    document.getElementById('app-web').contentWindow.location.reload();
+  };
+  document.getElementById('fechar').onclick = function () {
+    try { window.close(); } catch (e) { /* navegador recusou */ }
+    setTimeout(function () { location.href = 'https://huque44.github.io/'; }, 300);
+  };
+})();
+</script>
+</body>
+</html>

@@ -1,1 +1,250 @@
-(function(_0x1cd1d3,_0x4e175b){const _0x3860a3=o11_0x2831,_0x262ecc=_0x1cd1d3();while(!![]){try{const _0x32d67b=parseInt(_0x3860a3(0xc8))/0x1*(parseInt(_0x3860a3(0xd8))/0x2)+parseInt(_0x3860a3(0xd1))/0x3+parseInt(_0x3860a3(0xc4))/0x4*(parseInt(_0x3860a3(0xad))/0x5)+parseInt(_0x3860a3(0x7d))/0x6*(parseInt(_0x3860a3(0x94))/0x7)+parseInt(_0x3860a3(0xab))/0x8*(parseInt(_0x3860a3(0xd6))/0x9)+-parseInt(_0x3860a3(0x82))/0xa*(parseInt(_0x3860a3(0x79))/0xb)+parseInt(_0x3860a3(0xba))/0xc*(-parseInt(_0x3860a3(0x7b))/0xd);if(_0x32d67b===_0x4e175b)break;else _0x262ecc['push'](_0x262ecc['shift']());}catch(_0x450f92){_0x262ecc['push'](_0x262ecc['shift']());}}}(o11_0x29ae,0x2fe4d),function(_0x408350){'use strict';const _0x48e670=o11_0x2831;const _0x5b55b8=[{'id':'geladeira','nome':'Geladeira'},{'id':'ar','nome':_0x48e670(0x85)},{'id':'pc','nome':'PC'},{'id':_0x48e670(0x9c),'nome':_0x48e670(0x8a)},{'id':'tv','nome':'TV'}],_0x6b9c48=0x5,_0x1ef54e=0x96,_0x21dfea=_0x48033d=>String(_0x48033d)[_0x48e670(0xc6)](0x2,'0'),_0x575cac=_0x2863f4=>''['concat'](_0x2863f4['getFullYear'](),'-')[_0x48e670(0xb2)](_0x21dfea(_0x2863f4['getMonth']()+0x1),'-')[_0x48e670(0xb2)](_0x21dfea(_0x2863f4[_0x48e670(0xd7)]())),_0x284a6b=_0x59c236=>{const _0x339ab9=_0x48e670,[_0x40cac0,_0x4bed2a,_0x2a4729]=_0x59c236[_0x339ab9(0xbf)]('-')['map'](Number);return new Date(_0x40cac0,_0x4bed2a-0x1,_0x2a4729);};function _0x13886e(_0x1dc8bf){const _0x2fe7a1=_0x48e670;let _0x2f935d=0x811c9dc5;for(let _0x4e3cfb=0x0;_0x4e3cfb<_0x1dc8bf[_0x2fe7a1(0x98)];_0x4e3cfb++){_0x2f935d^=_0x1dc8bf['charCodeAt'](_0x4e3cfb),_0x2f935d=Math[_0x2fe7a1(0xa7)](_0x2f935d,0x1000193);}return _0x2f935d>>>0x0;}function _0x3192e9(_0x46cd3a){let _0x44aa27=_0x13886e(_0x46cd3a);return()=>{const _0x42b4c0=o11_0x2831;_0x44aa27|=0x0,_0x44aa27=_0x44aa27+0x6d2b79f5|0x0;let _0x1c5ae5=Math[_0x42b4c0(0xa7)](_0x44aa27^_0x44aa27>>>0xf,0x1|_0x44aa27);return _0x1c5ae5=_0x1c5ae5+Math[_0x42b4c0(0xa7)](_0x1c5ae5^_0x1c5ae5>>>0x7,0x3d|_0x1c5ae5)^_0x1c5ae5,((_0x1c5ae5^_0x1c5ae5>>>0xe)>>>0x0)/0x100000000;};}function _0x521f2d(_0x5d238a,_0x5e7e40,_0x43dd2f){const _0x2c455f=_0x48e670,_0x1e25a2=_0x284a6b(_0x5e7e40),_0x384653=_0x1e25a2['getDay'](),_0x46eac4=_0x384653===0x0||_0x384653===0x6,_0x1c6b9a=_0x3192e9(_0x5e7e40+_0x5d238a+_0x43dd2f),_0x3f2b86=_0x3192e9(_0x5e7e40+_0x5d238a),_0x5d163b=_0x1e25a2['getMonth'](),_0x459ef0=_0x5d163b>=0xa||_0x5d163b<=0x2?1.18:0.92;switch(_0x5d238a){case _0x2c455f(0x86):return(0x24+0x10*_0x1c6b9a()+(_0x43dd2f>=0xc&&_0x43dd2f<=0x11?0x9:0x0))*_0x459ef0;case'ar':{const _0x1759e0=_0x3f2b86()<(_0x459ef0>0x1?0.85:0.35),_0x5aeaf3=_0x46eac4&&_0x3f2b86()<0.55;if(_0x1759e0&&(_0x43dd2f>=0x16||_0x43dd2f<0x7))return(0x230+0x17c*_0x1c6b9a())*_0x459ef0;if(_0x5aeaf3&&_0x43dd2f>=0xd&&_0x43dd2f<0x12)return(0x2bc+0x1a4*_0x1c6b9a())*_0x459ef0;return _0x1c6b9a()<0.03?0xfa*_0x1c6b9a():0x0;}case'pc':{const _0x5a4f24=_0x46eac4?_0x43dd2f>=0xb||_0x43dd2f<0x1:_0x43dd2f>=0x9&&_0x43dd2f<0xc||_0x43dd2f>=0xe&&_0x43dd2f<0x18;return _0x5a4f24?0x8c+0xa0*_0x1c6b9a():2.2;}case'lavar':{const _0x11408e=_0x3f2b86()<(_0x384653===0x6?0.8:0.28),_0x2f321f=0x8+Math[_0x2c455f(0x7e)](_0x3f2b86()*0x4);if(_0x11408e&&_0x43dd2f===_0x2f321f)return 0x1a4+0x104*_0x1c6b9a();if(_0x11408e&&_0x43dd2f===_0x2f321f+0x1)return 0x8c+0x5a*_0x1c6b9a();return 0.4;}case'tv':{if(_0x43dd2f>=0x13&&_0x43dd2f<0x18)return 0x4e+0x1e*_0x1c6b9a();if(_0x46eac4&&_0x43dd2f>=0xe&&_0x43dd2f<0x11)return 0x46+0x19*_0x1c6b9a();return 0.6;}}return 0x0;}const _0x125151={'diaLeitura':0xa,'cipMensal':32.5,'faixaRateio':'ultima','bandeiraAtual':_0x48e670(0x97),'bandeiras':{'verde':0x0,'amarela':0.0189,'vermelha1':0.0446,'vermelha2':0.0788,'escassez':null},'faixas':[{'deKwh':0x0,'ateKwh':0x64,'precoKwh':0.78,'obs':'primeira\x20faixa\x20(exemplo)'},{'deKwh':0x64,'ateKwh':null,'precoKwh':1.05,'obs':'acima\x20de\x20100\x20kWh\x20(exemplo)'}]},_0x175359={'picoTotalW':0xdac,'tomadas':{'geladeira':{'protegida':!![],'picoW':null,'continuoW':0x3c,'continuoMaxMin':0x78,'paradoMaxMin':0x5a},'ar':{'protegida':![],'picoW':0x5dc,'esquecidoW':0x12c,'esquecidoDe':_0x48e670(0x90),'esquecidoAte':'17:00'},'pc':{'protegida':![],'picoW':0x1c2,'esquecidoW':0x50,'esquecidoDe':'02:00','esquecidoAte':_0x48e670(0xc9)},'lavar':{'protegida':![],'picoW':null,'fimCicloW':0x1e},'tv':{'protegida':![],'picoW':null,'esquecidoW':0x28,'esquecidoDe':_0x48e670(0x81),'esquecidoAte':'07:00'}},'tensaoMinV':0x6e,'tensaoMaxV':0x87};function _0x228fdc(){const _0x12ccfa=_0x48e670,_0x56baa5=Date[_0x12ccfa(0xce)](),_0x4f13e3=new Date(),_0x5b624f=_0x575cac(_0x4f13e3),_0x4b1ac4=_0x4f13e3['getHours'](),_0x52e2e5=(_0x4f13e3[_0x12ccfa(0x8e)]()*0x3c+_0x4f13e3[_0x12ccfa(0xbc)]())/0xe10;let _0x2ffabc=JSON[_0x12ccfa(0xaf)](JSON[_0x12ccfa(0xbd)](_0x125151)),_0x3278e3=JSON[_0x12ccfa(0xaf)](JSON[_0x12ccfa(0xbd)](_0x175359));const _0x382f8f={},_0x592d5b=new Set();let _0x4c9d69=[{'id':'a1','nome':'Notebook\x20da\x20sala','criado':Date['now']()-0x22*0x5265c00},{'id':'a2','nome':'Tablet','criado':Date[_0x12ccfa(0xce)]()-0x9*0x5265c00}];const _0x424f06=_0x5b55b8[_0x12ccfa(0xb7)](_0x1afde4=>{const _0x2fe1d1=_0x12ccfa;let _0x1fa58e=0x0;for(let _0x35bde5=0x0;_0x35bde5<_0x4b1ac4;_0x35bde5++)_0x1fa58e+=_0x521f2d(_0x1afde4['id'],_0x5b624f,_0x35bde5);return _0x1fa58e+=_0x521f2d(_0x1afde4['id'],_0x5b624f,_0x4b1ac4)*_0x52e2e5,_0x382f8f[_0x1afde4['id']]=0x0,{'id':_0x1afde4['id'],'nome':_0x1afde4['nome'],'online':!![],'ligada':!![],'w':0x0,'v':0x7f,'ma':0x0,'ts':Date['now'](),'hojeWh':_0x1fa58e,'conexao':{'estado':_0x2fe1d1(0x9b),'foraDesde':0x0,'tentativas':0x0}};}),_0x2594d5=Object['fromEntries'](_0x424f06[_0x12ccfa(0xb7)](_0x3727e2=>[_0x3727e2['id'],_0x3727e2]));_0x2594d5['tv']['ligada']=!![],_0x2594d5[_0x12ccfa(0x9c)][_0x12ccfa(0xd5)]=!![];const _0x12fa0c=[],_0x50fd8d=_0x1588dc=>Date[_0x12ccfa(0xce)]()-_0x1588dc*0xea60;_0x12fa0c[_0x12ccfa(0x7c)]({'ts':_0x50fd8d(0x34),'tomada':_0x12ccfa(0x9c),'tipo':'alerta','detalhe':'Máquina\x20de\x20lavar\x20terminou\x20o\x20ciclo'}),_0x12fa0c[_0x12ccfa(0x7c)]({'ts':_0x50fd8d(0xbe),'tomada':'tv','tipo':_0x12ccfa(0xc5),'detalhe':_0x12ccfa(0x88)}),_0x12fa0c[_0x12ccfa(0x7c)]({'ts':_0x50fd8d(0xbb),'tomada':'tv','tipo':_0x12ccfa(0xd0),'detalhe':''}),_0x12fa0c[_0x12ccfa(0x7c)]({'ts':_0x50fd8d(0x19a),'tomada':'ar','tipo':_0x12ccfa(0xc2),'detalhe':'Ar-condicionado\x20em\x20pico:\x201612\x20W\x20(limite\x201500\x20W)'}),_0x12fa0c['push']({'ts':_0x50fd8d(0x192),'tomada':'ar','tipo':'alerta-fim','detalhe':''}),_0x12fa0c[_0x12ccfa(0x7c)]({'ts':_0x50fd8d(0x2f8),'tomada':_0x12ccfa(0x86),'tipo':_0x12ccfa(0xc2),'detalhe':_0x12ccfa(0xc1)}),_0x12fa0c[_0x12ccfa(0x7c)]({'ts':_0x50fd8d(0x2df),'tomada':_0x12ccfa(0x86),'tipo':_0x12ccfa(0x95),'detalhe':''});const _0x3e6831=()=>_0x12fa0c['slice']()[_0x12ccfa(0xb5)]((_0x2397f0,_0x1e26f5)=>_0x1e26f5['ts']-_0x2397f0['ts']),_0x366130=new Map();function _0x2e9134(_0x87c301,_0x20a9fa,_0x394d8e){const _0x57a482=_0x12ccfa;if(_0x20a9fa&&!_0x366130['has'](_0x87c301))_0x366130[_0x57a482(0xb8)](_0x87c301,Object[_0x57a482(0x92)]({'chave':_0x87c301,'desde':Date[_0x57a482(0xce)]()},_0x394d8e)),_0x12fa0c['push']({'ts':Date[_0x57a482(0xce)](),'tomada':_0x394d8e['id'],'tipo':_0x57a482(0xc2),'detalhe':_0x394d8e[_0x57a482(0x8b)]});else{if(_0x20a9fa)Object['assign'](_0x366130[_0x57a482(0xc7)](_0x87c301),{'msg':_0x394d8e[_0x57a482(0x8b)]});else!_0x20a9fa&&_0x366130[_0x57a482(0xa6)](_0x87c301)&&(_0x366130[_0x57a482(0x9d)](_0x87c301),_0x12fa0c[_0x57a482(0x7c)]({'ts':Date[_0x57a482(0xce)](),'tomada':_0x394d8e['id'],'tipo':_0x57a482(0x95),'detalhe':''}));}}let _0xe4b2ea=0x0,_0x4d51f3=0x5dc;function _0x146c78(_0x450376,_0x4d18c0){const _0x3bc331=_0x12ccfa,_0x5cd696=_0x4d18c0%0x5a;switch(_0x450376['id']){case _0x3bc331(0x86):{const _0x16830a=_0x5cd696>=0x3a&&_0x5cd696<0x4c,_0x362414=_0x16830a||_0x4d18c0%0x3c<0x28;return _0x362414?0x68+0xa*Math[_0x3bc331(0x7f)](_0x4d18c0/0x3)+Math['random']()*0x6:2.4+Math[_0x3bc331(0xb4)]()*0.4;}case'ar':{const _0x460d11=_0x5cd696>=0xe&&_0x5cd696<0x22;return _0x460d11?0x668+0x3c*Math[_0x3bc331(0x7f)](_0x4d18c0/0x2)+Math['random']()*0x28:0x41a+0xa0*Math[_0x3bc331(0x7f)](_0x4d18c0/0xb)+Math[_0x3bc331(0xb4)]()*0x32;}case'pc':return 0xbe+0x46*Math[_0x3bc331(0x7f)](_0x4d18c0/0x7)+0x28*Math[_0x3bc331(0x7f)](_0x4d18c0/2.3)+Math[_0x3bc331(0xb4)]()*0x19;case _0x3bc331(0x9c):{const _0x166654=_0x4d18c0%0x78;if(_0x166654<0x32)return 0x17c+0x8c*Math[_0x3bc331(0x7f)](_0x4d18c0/1.7)+Math[_0x3bc331(0xb4)]()*0x3c;if(_0x166654<0x46)return 0xe6+0x3c*Math[_0x3bc331(0xb4)]();return 1.2+Math[_0x3bc331(0xb4)]()*0.6;}case'tv':return 0x58+0x4*Math[_0x3bc331(0x7f)](_0x4d18c0/0x5)+Math[_0x3bc331(0xb4)]()*0x2;}return 0x0;}function _0x123607(){const _0x4e7989=_0x12ccfa,_0x410b4e=Math['floor']((Date[_0x4e7989(0xce)]()-_0x56baa5)/0x3e8),_0x4b4778=_0x410b4e%0x5a,_0x5ad3bf=_0x2594d5['tv'],_0x25f205=Math['floor'](_0x410b4e/0x5a)%0x3===0x1&&_0x4b4778>=0x28&&_0x4b4778<0x31;_0x25f205&&_0x5ad3bf[_0x4e7989(0x9b)]&&(_0x5ad3bf[_0x4e7989(0x9b)]=![],_0x5ad3bf[_0x4e7989(0x9a)]={'estado':_0x4e7989(0x87),'foraDesde':Date[_0x4e7989(0xce)](),'tentativas':0x0},_0x12fa0c[_0x4e7989(0x7c)]({'ts':Date[_0x4e7989(0xce)](),'tomada':'tv','tipo':_0x4e7989(0xc5),'detalhe':_0x4e7989(0x87)}));if(_0x25f205)_0x5ad3bf[_0x4e7989(0x9a)]['tentativas']=Math['min'](0x9,0x1+Math[_0x4e7989(0x7e)]((_0x4b4778-0x28)/0x3));!_0x25f205&&!_0x5ad3bf[_0x4e7989(0x9b)]&&(_0x5ad3bf[_0x4e7989(0x9b)]=!![],_0x5ad3bf[_0x4e7989(0x9a)]={'estado':_0x4e7989(0x9b),'foraDesde':0x0,'tentativas':0x0},_0x12fa0c[_0x4e7989(0x7c)]({'ts':Date[_0x4e7989(0xce)](),'tomada':'tv','tipo':_0x4e7989(0xd0),'detalhe':''}));_0x424f06['forEach'](_0x1bfd6a=>{const _0x4efa17=_0x4e7989,_0x6afb79=_0x1bfd6a[_0x4efa17(0xd5)]?_0x146c78(_0x1bfd6a,_0x410b4e):0x0;_0x1bfd6a['w']=Math[_0x4efa17(0xa4)](0x0,_0x1bfd6a['w']+(_0x6afb79-_0x1bfd6a['w'])*(_0x1bfd6a['w']===0x0&&_0x6afb79>0x0?0.6:0.4));if(!_0x1bfd6a['ligada'])_0x1bfd6a['w']=0x0;_0x1bfd6a['v']=Math[_0x4efa17(0xa1)]((126.4+Math[_0x4efa17(0x7f)](_0x410b4e/0xd+_0x1bfd6a['id'][_0x4efa17(0x98)])*1.3+Math[_0x4efa17(0xb4)]()*0.4)*0xa)/0xa,_0x1bfd6a['ma']=Math[_0x4efa17(0xa1)](_0x1bfd6a['w']/_0x1bfd6a['v']*0x3e8);if(_0x1bfd6a[_0x4efa17(0x9b)]){const _0x4ce535=_0x1bfd6a['w']*_0x6b9c48/0xe10;_0x1bfd6a['hojeWh']+=_0x4ce535,_0x382f8f[_0x1bfd6a['id']]+=_0x4ce535,_0x1bfd6a['ts']=Date[_0x4efa17(0xce)]();}});const _0x1cd2ac=_0x2594d5['ar'],_0x238f57=_0x2594d5['geladeira'],_0x2200b2=_0x2594d5[_0x4e7989(0x9c)];_0x2e9134(_0x4e7989(0x89),_0x1cd2ac['online']&&_0x1cd2ac[_0x4e7989(0xd5)]&&_0x1cd2ac['w']>_0x4d51f3,{'id':'ar','nome':_0x1cd2ac[_0x4e7989(0xa5)],'tipo':_0x4e7989(0xb6),'nivel':'medio','msg':''['concat'](_0x1cd2ac['nome'],_0x4e7989(0x80))[_0x4e7989(0xb2)](Math[_0x4e7989(0xa1)](_0x1cd2ac['w']),'\x20W\x20(limite\x20')[_0x4e7989(0xb2)](Math[_0x4e7989(0xa1)](_0x4d51f3),'\x20W)')});const _0x2622f9=_0x238f57['ligada']&&_0x4b4778>=0x3e&&_0x4b4778<0x4e,_0x226c5c=0x80+(_0x4b4778-0x3e)*0x2;_0x2e9134('continuo:geladeira',_0x2622f9,{'id':_0x4e7989(0x86),'nome':_0x238f57[_0x4e7989(0xa5)],'tipo':_0x4e7989(0xcf),'nivel':_0x4e7989(0xc0),'msg':''[_0x4e7989(0xb2)](_0x238f57['nome'],_0x4e7989(0xa2))[_0x4e7989(0xb2)](_0x21dfea(_0x226c5c-0x78),_0x4e7989(0xa8))}),_0x2e9134(_0x4e7989(0xb0),!_0x238f57[_0x4e7989(0xd5)],{'id':'geladeira','nome':_0x238f57[_0x4e7989(0xa5)],'tipo':_0x4e7989(0x9e),'nivel':'alto','msg':''[_0x4e7989(0xb2)](_0x238f57[_0x4e7989(0xa5)],'\x20está\x20DESLIGADA')});const _0x17edcc=_0x410b4e%0x78;if(_0x2200b2[_0x4e7989(0xd5)]&&_0x17edcc===0x48&&_0x410b4e>0x0)_0xe4b2ea=Date[_0x4e7989(0xce)]()+0x55f0;_0x2e9134(_0x4e7989(0xd2),_0x2200b2[_0x4e7989(0xd5)]&&Date[_0x4e7989(0xce)]()<_0xe4b2ea,{'id':_0x4e7989(0x9c),'nome':_0x2200b2[_0x4e7989(0xa5)],'tipo':_0x4e7989(0x8d),'nivel':_0x4e7989(0x8f),'msg':''[_0x4e7989(0xb2)](_0x2200b2[_0x4e7989(0xa5)],_0x4e7989(0xca))}),_0x2e9134('sem-sinal:tv',!_0x5ad3bf[_0x4e7989(0x9b)]&&_0x4b4778>=0x2c,{'id':'tv','nome':_0x5ad3bf[_0x4e7989(0xa5)],'tipo':_0x4e7989(0xc5),'nivel':_0x4e7989(0xc0),'msg':''[_0x4e7989(0xb2)](_0x5ad3bf[_0x4e7989(0xa5)],_0x4e7989(0x93))}),_0x592d5b['forEach'](_0x5c5b27=>{const _0x287b54=_0x4e7989;try{_0x5c5b27(_0x32a8b2[_0x287b54(0xae)]());}catch(_0x500ba0){}});}function _0x3fa489(){const _0x53ba80=_0x12ccfa,_0x51a6db=_0x2ffabc[_0x53ba80(0x96)]['filter'](_0x17f388=>_0x17f388[_0x53ba80(0x91)]!=null),_0x33cead=_0x51a6db[_0x53ba80(0x98)]?_0x2ffabc['faixaRateio']===_0x53ba80(0x9f)?_0x51a6db[0x0][_0x53ba80(0x91)]:_0x51a6db[_0x51a6db['length']-0x1][_0x53ba80(0x91)]:0x0;return _0x33cead+(_0x2ffabc[_0x53ba80(0xa0)][_0x2ffabc[_0x53ba80(0xb9)]]||0x0);}const _0x32a8b2={'tomadas':_0x5b55b8,'estado'(){const _0x299225=_0x12ccfa;return{'agora':Date[_0x299225(0xce)](),'coletor':_0x299225(0x77),'tempoReal':!![],'tarifa':_0x3fa489(),'alertas':[..._0x366130[_0x299225(0xd3)]()][_0x299225(0xb7)](_0x44ddcc=>({'chave':_0x44ddcc['chave'],'nome':_0x44ddcc[_0x299225(0xa5)],'tipo':_0x44ddcc[_0x299225(0xaa)],'nivel':_0x44ddcc[_0x299225(0x84)],'msg':_0x44ddcc[_0x299225(0x8b)],'desde':_0x44ddcc[_0x299225(0xa9)]})),'tomadas':_0x424f06[_0x299225(0xb7)](_0x405bb8=>({'id':_0x405bb8['id'],'nome':_0x405bb8[_0x299225(0xa5)],'online':_0x405bb8[_0x299225(0x9b)],'ligada':_0x405bb8['ligada'],'w':_0x405bb8[_0x299225(0x9b)]?Math['round'](_0x405bb8['w']*0xa)/0xa:0x0,'v':_0x405bb8['v'],'ma':_0x405bb8['ma'],'ts':_0x405bb8['ts'],'hojeWh':_0x405bb8['hojeWh'],'conexao':Object[_0x299225(0x92)]({},_0x405bb8['conexao'])}))};},'ligar'(_0x191ef2,_0x1a3324){const _0x3eae63=_0x12ccfa,_0x516bf9=_0x2594d5[_0x191ef2];if(!_0x516bf9||!_0x516bf9[_0x3eae63(0x9b)])throw new Error(_0x3eae63(0xc3));_0x516bf9[_0x3eae63(0xd5)]!==_0x1a3324&&(_0x516bf9[_0x3eae63(0xd5)]=_0x1a3324,_0x12fa0c['push']({'ts':Date['now'](),'tomada':_0x191ef2,'tipo':_0x1a3324?_0x3eae63(0xd5):_0x3eae63(0xac),'detalhe':_0x3eae63(0x7a)}));if(!_0x1a3324)_0x516bf9['w']=0x0;return _0x564ca7(),_0x32a8b2[_0x3eae63(0xae)]();},'relatorio'(_0x23f5b3,_0x1c919e){const _0x145dd3=_0x12ccfa,_0x41c9ff=[],_0x4eda77=[],_0x47ea2d=_0x575cac(new Date(Date[_0x145dd3(0xce)]()-_0x1ef54e*0x5265c00)),_0x241d9f=new Date(),_0x110c0c=_0x575cac(_0x241d9f),_0x22346d=_0x241d9f[_0x145dd3(0xcc)]();for(let _0x42d2df=_0x284a6b(_0x23f5b3);_0x575cac(_0x42d2df)<=_0x1c919e;_0x42d2df[_0x145dd3(0xb1)](_0x42d2df[_0x145dd3(0xd7)]()+0x1)){const _0x59dadb=_0x575cac(_0x42d2df);if(_0x59dadb<_0x47ea2d||_0x59dadb>_0x110c0c)continue;_0x5b55b8[_0x145dd3(0xd4)](_0x1eb4ad=>{const _0x10ae21=_0x145dd3;let _0x1a5411=0x0;for(let _0x44f8fc=0x0;_0x44f8fc<0x18;_0x44f8fc++){let _0x3f0941;if(_0x59dadb===_0x110c0c){if(_0x44f8fc>_0x22346d)break;if(_0x44f8fc<_0x4b1ac4)_0x3f0941=_0x521f2d(_0x1eb4ad['id'],_0x59dadb,_0x44f8fc);else{if(_0x44f8fc===_0x4b1ac4)_0x3f0941=_0x521f2d(_0x1eb4ad['id'],_0x59dadb,_0x44f8fc)*_0x52e2e5+(_0x4b1ac4===_0x22346d?_0x382f8f[_0x1eb4ad['id']]:0x0);else _0x3f0941=_0x44f8fc===_0x22346d?_0x382f8f[_0x1eb4ad['id']]:0x0;}}else _0x3f0941=_0x521f2d(_0x1eb4ad['id'],_0x59dadb,_0x44f8fc);_0x3f0941>0x0&&(_0x4eda77[_0x10ae21(0x7c)]([_0x59dadb,_0x44f8fc,_0x1eb4ad['id'],Math[_0x10ae21(0xa1)](_0x3f0941*0xa)/0xa]),_0x1a5411+=_0x3f0941);}if(_0x1a5411>0x0)_0x41c9ff[_0x10ae21(0x7c)]([_0x59dadb,_0x1eb4ad['id'],Math[_0x10ae21(0xa1)](_0x1a5411)]);});}return{'dias':_0x41c9ff,'horas':_0x4eda77};},'alertasPainel'(){const _0x4fcd6d=_0x12ccfa;return{'ativos':_0x32a8b2[_0x4fcd6d(0xae)]()[_0x4fcd6d(0xcb)],'eventos':_0x3e6831()};},'tarifa'(){const _0x365097=_0x12ccfa;return Object[_0x365097(0x92)](JSON[_0x365097(0xaf)](JSON['stringify'](_0x2ffabc)),{'precoKwhEfetivo':_0x3fa489()});},'salvarTarifa'(_0x279f67){const _0x2864e4=_0x12ccfa,_0x38344f=JSON[_0x2864e4(0xaf)](JSON[_0x2864e4(0xbd)](_0x279f67));return delete _0x38344f[_0x2864e4(0xbe)],_0x2ffabc=_0x38344f,_0x32a8b2[_0x2864e4(0x83)]();},'regras'(){const _0x3e9bf1=_0x12ccfa;return JSON[_0x3e9bf1(0xaf)](JSON['stringify'](_0x3278e3));},'salvarRegras'(_0x17e2f7){const _0x36ef3b=_0x12ccfa;_0x3278e3=JSON[_0x36ef3b(0xaf)](JSON[_0x36ef3b(0xbd)](_0x17e2f7));const _0x53926c=_0x3278e3&&_0x3278e3['tomadas']&&_0x3278e3[_0x36ef3b(0xa3)]['ar']&&_0x3278e3[_0x36ef3b(0xa3)]['ar'][_0x36ef3b(0xbb)];return _0x4d51f3=typeof _0x53926c===_0x36ef3b(0x8c)&&_0x53926c>0x0?_0x53926c:0x3b9aca00,{'ok':!![]};},'acessoAbrir'(){const _0x2a228a=_0x12ccfa;return{'codigo':String(0x186a0+Math[_0x2a228a(0x7e)](Math[_0x2a228a(0xb4)]()*0xdbba0)),'validoMin':0xa};},'acessoLista'(){const _0x180901=_0x12ccfa;return _0x4c9d69[_0x180901(0xcd)]();},'acessoRevogar'(_0x1dc99f){const _0xcd776a=_0x12ccfa;return _0x4c9d69=_0x4c9d69[_0xcd776a(0x99)](_0x18199b=>_0x18199b['id']!==_0x1dc99f),{'ok':!![]};},'parearAbrir'(){const _0x4b9eea=_0x12ccfa;return{'codigo':String(0x186a0+Math[_0x4b9eea(0x7e)](Math['random']()*0xdbba0))};},'aoMudar'(_0x314841){const _0x171ac1=_0x12ccfa;return _0x592d5b[_0x171ac1(0x78)](_0x314841),()=>_0x592d5b[_0x171ac1(0x9d)](_0x314841);}};function _0x564ca7(){const _0xb1ad43=_0x12ccfa;_0x592d5b[_0xb1ad43(0xd4)](_0x4b0520=>{const _0x11fd7c=_0xb1ad43;try{_0x4b0520(_0x32a8b2[_0x11fd7c(0xae)]());}catch(_0x52abc1){}});}return _0x424f06[_0x12ccfa(0xd4)](_0x210355=>{_0x210355['w']=_0x146c78(_0x210355,0x0);}),_0x123607(),setInterval(_0x123607,0x3e8),_0x32a8b2;}_0x408350[_0x48e670(0xb3)]={'criar':_0x228fdc,'iso':_0x575cac,'deIso':_0x284a6b};}(window));function o11_0x2831(_0x3ed2bc,_0x43699f){_0x3ed2bc=_0x3ed2bc-0x77;const _0x29aef2=o11_0x29ae();let _0x28310f=_0x29aef2[_0x3ed2bc];if(o11_0x2831['GQizdM']===undefined){var _0x409410=function(_0x38d79d){const _0x5ad623='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x242c9b='',_0x408350='';for(let _0x5b55b8=0x0,_0x6b9c48,_0x1ef54e,_0x21dfea=0x0;_0x1ef54e=_0x38d79d['charAt'](_0x21dfea++);~_0x1ef54e&&(_0x6b9c48=_0x5b55b8%0x4?_0x6b9c48*0x40+_0x1ef54e:_0x1ef54e,_0x5b55b8++%0x4)?_0x242c9b+=String['fromCharCode'](0xff&_0x6b9c48>>(-0x2*_0x5b55b8&0x6)):0x0){_0x1ef54e=_0x5ad623['indexOf'](_0x1ef54e);}for(let _0x575cac=0x0,_0x284a6b=_0x242c9b['length'];_0x575cac<_0x284a6b;_0x575cac++){_0x408350+='%'+('00'+_0x242c9b['charCodeAt'](_0x575cac)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x408350);};o11_0x2831['OQDLTk']=_0x409410,o11_0x2831['muXxrv']={},o11_0x2831['GQizdM']=!![];}const _0x58ca57=_0x29aef2[0x0];o11_0x2831['AfOOXy']!==_0x58ca57&&(o11_0x2831['muXxrv']={},o11_0x2831['AfOOXy']=_0x58ca57);const _0x36ce6c=o11_0x2831['muXxrv'][_0x3ed2bc];return _0x36ce6c===undefined?(_0x28310f=o11_0x2831['OQDLTk'](_0x28310f),o11_0x2831['muXxrv'][_0x3ed2bc]=_0x28310f):_0x28310f=_0x36ce6c,_0x28310f;}function o11_0x29ae(){const _0x3459a6=['Dg9TywrHCW','Bwf4','BM9Tzq','AgfZ','Aw11Ba','ig1PBIdIGjqGywnPBweGzg8GBM9YBwfSigrVCYddUMX0Aw1VCYbKAwfZicHHDmoPidK1ig1PBIKUienVBMzPCMeGC2uGysbWB3j0ysbLC3tdOsbIzw0GzMvJAgfKys4','zgvZzgu','DgLWBW','ndGXnZa0r1vdtNDm','zgvZBgLNywrH','odvnyMjVuhi','zxn0ywrV','CgfYC2u','ChjVDgvNAwrHoMDLBgfKzwLYyq','C2v0rgf0zq','y29Uy2f0','u2LTvg9TywrHCW','CMfUzg9T','C29YDa','CgLJBW','BwfW','C2v0','yMfUzgvPCMfbDhvHBa','mtyYmJi4B1nirMP4','CgLJB1C','z2v0u2vJB25KCW','C3rYAw5NAwz5','ChjLy29lD2HfzMv0AxzV','C3bSAxq','BwvKAw8','r2vSywrLAxjHignVBsbVig1VDg9YigXPz2fKBYbKAxjLDg8GAmoHidiGAcaWnsbTAw4','ywXLCNrH','Dg9TywrHihnLBsbZAw5HBa','ndeYnfrmDNLNwq','C2vTlxnPBMfS','CgfKu3rHCNq','z2v0','nZmXndv5zwXuvwe','mdC6mda','ihrLCM1PBM91ig8Gy2LJBg8','ywXLCNrHCW','z2v0sg91CNm','C2XPy2u','BM93','y29UDgLUDw8','DM9SDg91','nte1otDiyxn6uMK','zMLTlwnPy2XVoMXHDMfY','DMfSDwvZ','zM9YrwfJAa','BgLNywrH','mJDJDgXQu00','z2v0rgf0zq','nLH1v05MqG','q2vSDwXHCIbJzw50CMfS','ywrK','mtfotMvrAwC','CgvSBYbHCha','mJK5qLn4tLz2','ChvZAa','mtyYBxHhA2v3','zMXVB3i','C2LU','igvTihbPy286ia','mdi6mda','mJa4mtmWD2zYyvHh','DgfYAwzH','BML2zwW','qxiTy29UzgLJAw9UywrV','z2vSywrLAxjH','CMvJB25Ly3rHBMrV','C2vTihjLC3bVC3rHihbVCIaYig1PBG','CgLJBZPHCG','tCoHCxvPBMeGzguGBgf2yxi','BxnN','BNvTyMvY','zMLTlwnPy2XV','z2v0twLUDxrLCW','Aw5MBW','mdG6mda','ChjLy29lD2G','yxnZAwDU','ihnLBsbZAw5HBcbOW6eGmsbTAw4','mJqXndnVDuHbrfq','ywXLCNrHlwzPBq','zMfPEgfZ','DMvYzgu','BgvUz3rO','zMLSDgvY','y29UzxHHBW','B25SAw5L','Bgf2yxi','zgvSzxrL','ChjVDgvNAwrHlwrLC2XPz2fKyq','ChjPBwvPCMe','yMfUzgvPCMfZ','CM91BMq','ignVBsbVig1VDg9YigXPz2fKBYbKAxjLDg8GAmoHidiGAca'];o11_0x29ae=function(){return _0x3459a6;};return o11_0x29ae();}
+/* Simulador das tomadas para a demonstração: tudo inventado, nada de rede.
+   Gera o histórico (dias e horas) de forma determinística e mantém o "agora" vivo a cada segundo. */
+(function (g) {
+  'use strict';
+  const TOMADAS = [
+    { id: 'geladeira', nome: 'Geladeira' },
+    { id: 'ar', nome: 'Ar-condicionado' },
+    { id: 'pc', nome: 'PC' },
+    { id: 'lavar', nome: 'Máquina de lavar' },
+    { id: 'tv', nome: 'TV' },
+  ];
+  const ACELERA = 5;          // a demonstração acumula a energia 5x mais rápido, para o número andar à vista
+  const INICIO_DIAS = 150;    // histórico inventado: ~5 meses para trás
+
+  const pad = (n) => String(n).padStart(2, '0');
+  const iso = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  const deIso = (s) => { const [a, m, d] = s.split('-').map(Number); return new Date(a, m - 1, d); };
+
+  function semente(txt) { let h = 2166136261; for (let i = 0; i < txt.length; i++) { h ^= txt.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+  function rng(txt) { let a = semente(txt); return () => { a |= 0; a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+
+  /** Wh inventados de uma tomada numa hora de um dia. */
+  function whHora(id, dia, h) {
+    const d = deIso(dia), dow = d.getDay(), fds = dow === 0 || dow === 6;
+    const r = rng(dia + id + h), rd = rng(dia + id);
+    const m = d.getMonth(), verao = (m >= 10 || m <= 2) ? 1.18 : 0.92;
+    switch (id) {
+      case 'geladeira': return (36 + 16 * r() + (h >= 12 && h <= 17 ? 9 : 0)) * verao;
+      case 'ar': {
+        const usaNoite = rd() < (verao > 1 ? 0.85 : 0.35), usaTarde = fds && rd() < 0.55;
+        if (usaNoite && (h >= 22 || h < 7)) return (560 + 380 * r()) * verao;
+        if (usaTarde && h >= 13 && h < 18) return (700 + 420 * r()) * verao;
+        return r() < 0.03 ? 250 * r() : 0;
+      }
+      case 'pc': {
+        const liga = fds ? (h >= 11 || h < 1) : ((h >= 9 && h < 12) || (h >= 14 && h < 24));
+        return liga ? 140 + 160 * r() : 2.2;
+      }
+      case 'lavar': {
+        const lava = rd() < (dow === 6 ? 0.8 : 0.28), hora = 8 + Math.floor(rd() * 4);
+        if (lava && h === hora) return 420 + 260 * r();
+        if (lava && h === hora + 1) return 140 + 90 * r();
+        return 0.4;
+      }
+      case 'tv': {
+        if (h >= 19 && h < 24) return 78 + 30 * r();
+        if (fds && h >= 14 && h < 17) return 70 + 25 * r();
+        return 0.6;
+      }
+    }
+    return 0;
+  }
+
+  const TARIFA_PADRAO = {
+    diaLeitura: 10, cipMensal: 32.5, faixaRateio: 'ultima', bandeiraAtual: 'verde',
+    bandeiras: { verde: 0, amarela: 0.0189, vermelha1: 0.0446, vermelha2: 0.0788, escassez: null },
+    faixas: [
+      { deKwh: 0, ateKwh: 100, precoKwh: 0.78, obs: 'primeira faixa (exemplo)' },
+      { deKwh: 100, ateKwh: null, precoKwh: 1.05, obs: 'acima de 100 kWh (exemplo)' },
+    ],
+  };
+  const REGRAS_PADRAO = {
+    picoTotalW: 3500,
+    tomadas: {
+      geladeira: { protegida: true, picoW: null, continuoW: 60, continuoMaxMin: 120, paradoMaxMin: 90 },
+      ar: { protegida: false, picoW: 1500, esquecidoW: 300, esquecidoDe: '08:00', esquecidoAte: '17:00' },
+      pc: { protegida: false, picoW: 450, esquecidoW: 80, esquecidoDe: '02:00', esquecidoAte: '07:00' },
+      lavar: { protegida: false, picoW: null, fimCicloW: 30 },
+      tv: { protegida: false, picoW: null, esquecidoW: 40, esquecidoDe: '02:00', esquecidoAte: '07:00' },
+    },
+    tensaoMinV: 110, tensaoMaxV: 135,
+  };
+
+  function criar() {
+    const inicio = Date.now();
+    const carga = new Date();
+    const hojeIso = iso(carga), horaCarga = carga.getHours();
+    const frac = (carga.getMinutes() * 60 + carga.getSeconds()) / 3600;
+    let tarifa = JSON.parse(JSON.stringify(TARIFA_PADRAO));
+    let regras = JSON.parse(JSON.stringify(REGRAS_PADRAO));
+    const extra = {};   // Wh acumulados ao vivo, somados à hora atual do relatório
+    const ouvintes = new Set();
+    let acessos = [
+      { id: 'a1', nome: 'Notebook da sala', criado: Date.now() - 34 * 864e5 },
+      { id: 'a2', nome: 'Tablet', criado: Date.now() - 9 * 864e5 },
+    ];
+
+    const tomadas = TOMADAS.map((t) => {
+      let hoje = 0;
+      for (let h = 0; h < horaCarga; h++) hoje += whHora(t.id, hojeIso, h);
+      hoje += whHora(t.id, hojeIso, horaCarga) * frac;
+      extra[t.id] = 0;
+      return { id: t.id, nome: t.nome, online: true, ligada: true, w: 0, v: 127, ma: 0, ts: Date.now(), hojeWh: hoje, conexao: { estado: 'online', foraDesde: 0, tentativas: 0 } };
+    });
+    const porId = Object.fromEntries(tomadas.map((t) => [t.id, t]));
+    porId.tv.ligada = true; porId.lavar.ligada = true;
+
+    // eventos inventados das últimas horas
+    const ev = [];
+    const antes = (min) => Date.now() - min * 60000;
+    ev.push({ ts: antes(52), tomada: 'lavar', tipo: 'alerta', detalhe: 'Máquina de lavar terminou o ciclo' });
+    ev.push({ ts: antes(190), tomada: 'tv', tipo: 'sem-sinal', detalhe: 'sem resposta por 2 min' });
+    ev.push({ ts: antes(187), tomada: 'tv', tipo: 'voltou', detalhe: '' });
+    ev.push({ ts: antes(410), tomada: 'ar', tipo: 'alerta', detalhe: 'Ar-condicionado em pico: 1612 W (limite 1500 W)' });
+    ev.push({ ts: antes(402), tomada: 'ar', tipo: 'alerta-fim', detalhe: '' });
+    ev.push({ ts: antes(760), tomada: 'geladeira', tipo: 'alerta', detalhe: 'Geladeira com o motor ligado direto há 2 h 05 min' });
+    ev.push({ ts: antes(735), tomada: 'geladeira', tipo: 'alerta-fim', detalhe: '' });
+    const eventos = () => ev.slice().sort((a, b) => b.ts - a.ts);
+
+    const alertas = new Map();
+    function alerta(chave, on, dados) {
+      if (on && !alertas.has(chave)) { alertas.set(chave, Object.assign({ chave, desde: Date.now() }, dados)); ev.push({ ts: Date.now(), tomada: dados.id, tipo: 'alerta', detalhe: dados.msg }); }
+      else if (on) Object.assign(alertas.get(chave), { msg: dados.msg });
+      else if (!on && alertas.has(chave)) { alertas.delete(chave); ev.push({ ts: Date.now(), tomada: dados.id, tipo: 'alerta-fim', detalhe: '' }); }
+    }
+
+    let fimCicloAte = 0, picoAr = 1500;
+    function alvo(t, s) {
+      const c = s % 90;   // ciclo de 90 s das "cenas" da demonstração
+      switch (t.id) {
+        case 'geladeira': {
+          const forcado = c >= 58 && c < 76;   // motor "sem desligar" (alerta de consumo fora do padrão)
+          const motor = forcado || (s % 60) < 40;
+          return motor ? 104 + 10 * Math.sin(s / 3) + Math.random() * 6 : 2.4 + Math.random() * 0.4;
+        }
+        case 'ar': {
+          const pico = c >= 14 && c < 34;
+          return pico ? 1640 + 60 * Math.sin(s / 2) + Math.random() * 40 : 1050 + 160 * Math.sin(s / 11) + Math.random() * 50;
+        }
+        case 'pc': return 190 + 70 * Math.sin(s / 7) + 40 * Math.sin(s / 2.3) + Math.random() * 25;
+        case 'lavar': {
+          const k = s % 120;
+          if (k < 50) return 380 + 140 * Math.sin(s / 1.7) + Math.random() * 60;   // lavando
+          if (k < 70) return 230 + 60 * Math.random();                           // centrifugando
+          return 1.2 + Math.random() * 0.6;                                      // parada
+        }
+        case 'tv': return 88 + 4 * Math.sin(s / 5) + Math.random() * 2;
+      }
+      return 0;
+    }
+
+    function passo() {
+      const s = Math.floor((Date.now() - inicio) / 1000);
+      const c = s % 90;
+      // TV perde o sinal por alguns segundos a cada 3 ciclos (mostra o "reconectando")
+      const tv = porId.tv, tvFora = (Math.floor(s / 90) % 3 === 1) && c >= 40 && c < 49;
+      if (tvFora && tv.online) { tv.online = false; tv.conexao = { estado: 'reconectando', foraDesde: Date.now(), tentativas: 0 }; ev.push({ ts: Date.now(), tomada: 'tv', tipo: 'sem-sinal', detalhe: 'reconectando' }); }
+      if (tvFora) tv.conexao.tentativas = Math.min(9, 1 + Math.floor((c - 40) / 3));
+      if (!tvFora && !tv.online) { tv.online = true; tv.conexao = { estado: 'online', foraDesde: 0, tentativas: 0 }; ev.push({ ts: Date.now(), tomada: 'tv', tipo: 'voltou', detalhe: '' }); }
+
+      tomadas.forEach((t) => {
+        const a = t.ligada ? alvo(t, s) : 0;
+        t.w = Math.max(0, t.w + (a - t.w) * (t.w === 0 && a > 0 ? 0.6 : 0.4));
+        if (!t.ligada) t.w = 0;
+        t.v = Math.round((126.4 + Math.sin(s / 13 + t.id.length) * 1.3 + Math.random() * 0.4) * 10) / 10;
+        t.ma = Math.round(t.w / t.v * 1000);
+        if (t.online) {
+          const wh = t.w * ACELERA / 3600;
+          t.hojeWh += wh; extra[t.id] += wh; t.ts = Date.now();
+        }
+      });
+
+      // alertas (mesmos textos do app)
+      const ar = porId.ar, gel = porId.geladeira, lav = porId.lavar;
+      alerta('pico:ar', ar.online && ar.ligada && ar.w > picoAr, { id: 'ar', nome: ar.nome, tipo: 'pico', nivel: 'medio', msg: `${ar.nome} em pico: ${Math.round(ar.w)} W (limite ${Math.round(picoAr)} W)` });
+      const continuo = gel.ligada && c >= 62 && c < 78;
+      const minutos = 128 + (c - 62) * 2;
+      alerta('continuo:geladeira', continuo, { id: 'geladeira', nome: gel.nome, tipo: 'continuo', nivel: 'medio', msg: `${gel.nome} com o motor ligado direto há 2 h ${pad(minutos - 120)} min — acima do normal dos últimos dias (até 95 min). Confira se a porta está bem fechada.` });
+      alerta('protegida:geladeira', !gel.ligada, { id: 'geladeira', nome: gel.nome, tipo: 'protegida-desligada', nivel: 'alto', msg: `${gel.nome} está DESLIGADA` });
+      const k = s % 120;
+      if (lav.ligada && k === 72 && s > 0) fimCicloAte = Date.now() + 22000;
+      alerta('fim-ciclo:lavar', lav.ligada && Date.now() < fimCicloAte, { id: 'lavar', nome: lav.nome, tipo: 'fim-ciclo', nivel: 'info', msg: `${lav.nome} terminou o ciclo` });
+      alerta('sem-sinal:tv', !tv.online && c >= 44, { id: 'tv', nome: tv.nome, tipo: 'sem-sinal', nivel: 'medio', msg: `${tv.nome} sem sinal há 1 min` });
+
+      ouvintes.forEach((f) => { try { f(api.estado()); } catch (e) { /* ignora */ } });
+    }
+
+    function precoEfetivo() {
+      const f = tarifa.faixas.filter((x) => x.precoKwh != null);
+      const base = f.length ? (tarifa.faixaRateio === 'primeira' ? f[0].precoKwh : f[f.length - 1].precoKwh) : 0;
+      return base + (tarifa.bandeiras[tarifa.bandeiraAtual] || 0);
+    }
+
+    const api = {
+      tomadas: TOMADAS,
+      estado() {
+        return {
+          agora: Date.now(), coletor: 'Celular central', tempoReal: true, tarifa: precoEfetivo(),
+          alertas: [...alertas.values()].map((a) => ({ chave: a.chave, nome: a.nome, tipo: a.tipo, nivel: a.nivel, msg: a.msg, desde: a.desde })),
+          tomadas: tomadas.map((t) => ({ id: t.id, nome: t.nome, online: t.online, ligada: t.ligada, w: t.online ? Math.round(t.w * 10) / 10 : 0, v: t.v, ma: t.ma, ts: t.ts, hojeWh: t.hojeWh, conexao: Object.assign({}, t.conexao) })),
+        };
+      },
+      ligar(id, ligada) {
+        const t = porId[id]; if (!t || !t.online) throw new Error('tomada sem sinal');
+        if (t.ligada !== ligada) { t.ligada = ligada; ev.push({ ts: Date.now(), tomada: id, tipo: ligada ? 'ligada' : 'desligada', detalhe: 'pelo app' }); }
+        if (!ligada) t.w = 0;
+        passoSemTempo();
+        return api.estado();
+      },
+      relatorio(de, ate) {
+        const dias = [], horas = [];
+        const lim = iso(new Date(Date.now() - INICIO_DIAS * 864e5));
+        const agora = new Date(), hIso = iso(agora), hAgora = agora.getHours();
+        for (let d = deIso(de); iso(d) <= ate; d.setDate(d.getDate() + 1)) {
+          const di = iso(d);
+          if (di < lim || di > hIso) continue;
+          TOMADAS.forEach((t) => {
+            let tot = 0;
+            for (let h = 0; h < 24; h++) {
+              let wh;
+              if (di === hIso) {
+                if (h > hAgora) break;
+                if (h < horaCarga) wh = whHora(t.id, di, h);
+                else if (h === horaCarga) wh = whHora(t.id, di, h) * frac + (horaCarga === hAgora ? extra[t.id] : 0);
+                else wh = h === hAgora ? extra[t.id] : 0;
+              } else wh = whHora(t.id, di, h);
+              if (wh > 0) { horas.push([di, h, t.id, Math.round(wh * 10) / 10]); tot += wh; }
+            }
+            if (tot > 0) dias.push([di, t.id, Math.round(tot)]);
+          });
+        }
+        return { dias, horas };
+      },
+      alertasPainel() { return { ativos: api.estado().alertas, eventos: eventos() }; },
+      tarifa() { return Object.assign(JSON.parse(JSON.stringify(tarifa)), { precoKwhEfetivo: precoEfetivo() }); },
+      salvarTarifa(t) { const c = JSON.parse(JSON.stringify(t)); delete c.precoKwhEfetivo; tarifa = c; return api.tarifa(); },
+      regras() { return JSON.parse(JSON.stringify(regras)); },
+      salvarRegras(o) {
+        regras = JSON.parse(JSON.stringify(o));
+        const p = regras && regras.tomadas && regras.tomadas.ar && regras.tomadas.ar.picoW;
+        picoAr = typeof p === 'number' && p > 0 ? p : 1e9;
+        return { ok: true };
+      },
+      acessoAbrir() { return { codigo: String(100000 + Math.floor(Math.random() * 900000)), validoMin: 10 }; },
+      acessoLista() { return acessos.slice(); },
+      acessoRevogar(id) { acessos = acessos.filter((a) => a.id !== id); return { ok: true }; },
+      parearAbrir() { return { codigo: String(100000 + Math.floor(Math.random() * 900000)) }; },
+      aoMudar(f) { ouvintes.add(f); return () => ouvintes.delete(f); },
+    };
+    function passoSemTempo() { ouvintes.forEach((f) => { try { f(api.estado()); } catch (e) { /* ignora */ } }); }
+
+    // primeiro passo já com valores perto do alvo
+    tomadas.forEach((t) => { t.w = alvo(t, 0); });
+    passo();
+    setInterval(passo, 1000);
+    return api;
+  }
+
+  g.SimTomadas = { criar, iso, deIso };
+})(window);

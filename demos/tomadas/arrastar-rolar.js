@@ -1,1 +1,76 @@
-function ox_0x3dab(_0x1f994a,_0x555373){_0x1f994a=_0x1f994a-0x8f;var _0x1604b8=ox_0x1604();var _0x3dab57=_0x1604b8[_0x1f994a];if(ox_0x3dab['VBvhjH']===undefined){var _0x284cb8=function(_0x31b17a){var _0x3f814d='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';var _0x41be83='',_0x5dfde3='';for(var _0x35b9a3=0x0,_0xaf0f58,_0x4f59d5,_0x5201a4=0x0;_0x4f59d5=_0x31b17a['charAt'](_0x5201a4++);~_0x4f59d5&&(_0xaf0f58=_0x35b9a3%0x4?_0xaf0f58*0x40+_0x4f59d5:_0x4f59d5,_0x35b9a3++%0x4)?_0x41be83+=String['fromCharCode'](0xff&_0xaf0f58>>(-0x2*_0x35b9a3&0x6)):0x0){_0x4f59d5=_0x3f814d['indexOf'](_0x4f59d5);}for(var _0xcd85a7=0x0,_0x1e1c04=_0x41be83['length'];_0xcd85a7<_0x1e1c04;_0xcd85a7++){_0x5dfde3+='%'+('00'+_0x41be83['charCodeAt'](_0xcd85a7)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x5dfde3);};ox_0x3dab['JsLLVO']=_0x284cb8,ox_0x3dab['MITLgo']={},ox_0x3dab['VBvhjH']=!![];}var _0x59f44b=_0x1604b8[0x0];ox_0x3dab['iHDbTr']!==_0x59f44b&&(ox_0x3dab['MITLgo']={},ox_0x3dab['iHDbTr']=_0x59f44b);var _0x2858c7=ox_0x3dab['MITLgo'][_0x1f994a];return _0x2858c7===undefined?(_0x3dab57=ox_0x3dab['JsLLVO'](_0x3dab57),ox_0x3dab['MITLgo'][_0x1f994a]=_0x3dab57):_0x3dab57=_0x2858c7,_0x3dab57;}function ox_0x1604(){var _0x59d709=['z3jHyMjPBMC','DgvZDa','Bwf0y2HLCW','C2nYB2XSAw5NrwXLBwvUDa','ChjLDMvUDerLzMf1Bhq','nta5mdmWne5kExzdvG','y2XVC2vZDa','z2v0q29TChv0zwrtDhLSzq','B3zLCMzSB3Dy','DgfYz2v0','oti0ndi5oe5HvLDsBq','C2nYB2XSv2LKDgG','mJeWntm0qw93vMfv','otaYodq5mevVqwfgqG','mZLiz05kA0K','mtuWmdeWmKLPy2XRvq','khbYzwzLCNmTCMvKDwnLzc1TB3rPB246ihjLzhvJzsK','B3zLCMzSB3Dz','DxnLCLnLBgvJDa','y2XPy2S','ywjZ','BM9Uzq','Cg9PBNrLCNvW','y2XPzw50wq','x19HCNjHC3rHCLjVBgfY','mtqWnty1AwfwCKf1','mJvtCvbZAvm','y2XPzw50v2LKDgG','BM93','zwL4BW','C3rVCfbYB3bHz2f0Aw9U','C2nYB2XStgvMDa','C2nYB2XSvg9W','ywrKrxzLBNrmAxn0zw5LCG','re9nq29UDgvUDeXVywrLza','y2XPzw50wa','C3r5Bgu','qxjYyxn0yxjsB2XHCG','CMvTB3zLrxzLBNrmAxn0zw5LCG','CgfYzw50rwXLBwvUDa','zhjHz3n0yxj0','CMvHzhLtDgf0zq','mZnkug9bwvm','Bg9HzgLUzW','Cg9PBNrLCLr5Cgu','zg9JDw1LBNrfBgvTzw50','nJaWnti5mKvhqMzHwa','y2XPzw50sgvPz2H0','ovLtyufdsq','C2nYB2XSsgvPz2H0','y3vYC29Y','Cg9PBNrLCM1VDMu','zgvMyxvSDfzPzxC'];ox_0x1604=function(){return _0x59d709;};return ox_0x1604();}(function(_0x15d134,_0x417eb3){var _0xcf63be=ox_0x3dab,_0x46988a=_0x15d134();while(!![]){try{var _0x5b4e23=parseInt(_0xcf63be(0x91))/0x1+parseInt(_0xcf63be(0xb9))/0x2*(-parseInt(_0xcf63be(0xbb))/0x3)+parseInt(_0xcf63be(0xa6))/0x4+parseInt(_0xcf63be(0x92))/0x5*(parseInt(_0xcf63be(0xbc))/0x6)+parseInt(_0xcf63be(0xb7))/0x7+parseInt(_0xcf63be(0xb2))/0x8*(parseInt(_0xcf63be(0xa8))/0x9)+-parseInt(_0xcf63be(0xba))/0xa*(parseInt(_0xcf63be(0xa2))/0xb);if(_0x5b4e23===_0x417eb3)break;else _0x46988a['push'](_0x46988a['shift']());}catch(_0x885620){_0x46988a['push'](_0x46988a['shift']());}}}(ox_0x1604,0xbc711),(function(){'use strict';var _0x5cdc03=ox_0x3dab;var _0x5dfde3=0x6,_0x35b9a3='input,\x20textarea,\x20select,\x20[contenteditable=\x22true\x22],\x20input[type=\x22range\x22],\x20canvas,\x20.maplibregl-map,\x20.leaflet-container,\x20[data-sem-arrastar]';function _0xaf0f58(_0x5201a4,_0xcd85a7){var _0x4e1e52=ox_0x3dab,_0x1e1c04=_0xcd85a7[_0x4e1e52(0xac)];for(var _0x52671e=_0x5201a4;_0x52671e&&_0x52671e!==_0xcd85a7[_0x4e1e52(0xa5)];_0x52671e=_0x52671e[_0x4e1e52(0x9f)]){var _0x29777f=_0x1e1c04[_0x4e1e52(0xb4)](_0x52671e);if(/(auto|scroll)/[_0x4e1e52(0xae)](_0x29777f[_0x4e1e52(0xbe)])&&_0x52671e[_0x4e1e52(0xa9)]>_0x52671e['clientHeight']+0x2)return{'el':_0x52671e,'eixo':'y'};if(/(auto|scroll)/[_0x4e1e52(0xae)](_0x29777f[_0x4e1e52(0xb5)])&&_0x52671e[_0x4e1e52(0xb8)]>_0x52671e[_0x4e1e52(0x93)]+0x2)return{'el':_0x52671e,'eixo':'x'};}var _0x509798=_0xcd85a7[_0x4e1e52(0xb0)]||_0xcd85a7[_0x4e1e52(0xa5)];return _0x509798[_0x4e1e52(0xa9)]>_0x509798[_0x4e1e52(0xa7)]+0x2?{'el':_0x509798,'eixo':'y'}:null;}function _0x4f59d5(_0x28ac86){var _0x5ef113=ox_0x3dab;_0x28ac86=_0x28ac86||document;if(_0x28ac86[_0x5ef113(0x90)])return;_0x28ac86[_0x5ef113(0x90)]=!![];var _0x45077d=null,_0x561a36=0x0,_0x12ed8e=0x0,_0x2f6353=0x0,_0x12d354=0x0,_0xdde3d2=![],_0xae283a=0x0,_0x2ea424=0x0,_0x287cf0=0x0,_0x4b6eff=0x0;_0x28ac86[_0x5ef113(0x99)]('pointerdown',function(_0x1a1cbb){var _0x3e09b2=_0x5ef113;if(_0x1a1cbb[_0x3e09b2(0xa4)]!=='mouse'||_0x1a1cbb['button']!==0x0)return;if(_0x1a1cbb[_0x3e09b2(0xb6)][_0x3e09b2(0xb3)]&&_0x1a1cbb[_0x3e09b2(0xb6)][_0x3e09b2(0xb3)](_0x35b9a3))return;var _0x47da5b=_0xaf0f58(_0x1a1cbb[_0x3e09b2(0xb6)],_0x28ac86);if(!_0x47da5b)return;cancelAnimationFrame(_0x4b6eff),_0x45077d=_0x47da5b,_0x561a36=_0x1a1cbb[_0x3e09b2(0x9b)],_0x12ed8e=_0x1a1cbb[_0x3e09b2(0x8f)],_0x2f6353=_0x47da5b['el'][_0x3e09b2(0x98)],_0x12d354=_0x47da5b['el'][_0x3e09b2(0x97)],_0xdde3d2=![],_0xae283a=0x0,_0x2ea424=_0x47da5b[_0x3e09b2(0x95)]==='y'?_0x1a1cbb[_0x3e09b2(0x8f)]:_0x1a1cbb['clientX'],_0x287cf0=performance['now']();},!![]),_0x28ac86[_0x5ef113(0x99)](_0x5ef113(0xab),function(_0x8c5582){var _0x41a4af=_0x5ef113;if(!_0x45077d)return;var _0x51f44e=_0x8c5582[_0x41a4af(0x9b)]-_0x561a36,_0x46fd78=_0x8c5582[_0x41a4af(0x8f)]-_0x12ed8e;if(!_0xdde3d2){if(Math[_0x41a4af(0xc1)](_0x45077d[_0x41a4af(0x95)]==='y'?_0x46fd78:_0x51f44e)<_0x5dfde3)return;_0xdde3d2=!![],_0x28ac86[_0x41a4af(0xa5)][_0x41a4af(0x9c)][_0x41a4af(0xaa)]=_0x41a4af(0xad),_0x28ac86[_0x41a4af(0xa5)]['style']['userSelect']=_0x41a4af(0xc2);}if(_0x45077d[_0x41a4af(0x95)]==='y')_0x45077d['el']['scrollTop']=_0x2f6353-_0x46fd78;else _0x45077d['el'][_0x41a4af(0x97)]=_0x12d354-_0x51f44e;var _0x5ef6df=performance[_0x41a4af(0x94)](),_0x31c540=_0x45077d['eixo']==='y'?_0x8c5582[_0x41a4af(0x8f)]:_0x8c5582[_0x41a4af(0x9b)];_0x5ef6df>_0x287cf0&&(_0xae283a=(_0x31c540-_0x2ea424)/(_0x5ef6df-_0x287cf0),_0x2ea424=_0x31c540,_0x287cf0=_0x5ef6df),_0x8c5582[_0x41a4af(0xb1)]();},!![]);function _0x32c4d0(){var _0x3069ee=_0x5ef113;if(!_0x45077d)return;var _0x3d403a=_0x45077d;_0x45077d=null,_0x28ac86[_0x3069ee(0xa5)][_0x3069ee(0x9c)][_0x3069ee(0xaa)]='',_0x28ac86[_0x3069ee(0xa5)][_0x3069ee(0x9c)][_0x3069ee(0xbf)]='';if(!_0xdde3d2)return;var _0x449fe8=function(_0x65898e){var _0x305444=_0x3069ee;_0x65898e[_0x305444(0x96)](),_0x65898e[_0x305444(0xb1)](),_0x28ac86['removeEventListener'](_0x305444(0xc0),_0x449fe8,!![]);};_0x28ac86['addEventListener'](_0x3069ee(0xc0),_0x449fe8,!![]),setTimeout(function(){var _0x2d302f=_0x3069ee;_0x28ac86[_0x2d302f(0x9e)](_0x2d302f(0xc0),_0x449fe8,!![]);},0xfa),setTimeout(function(){_0xdde3d2=![];},0x0);var _0x544918=_0xae283a*0x10,_0xe9b1ed=_0x28ac86[_0x3069ee(0xac)]['matchMedia']&&_0x28ac86[_0x3069ee(0xac)]['matchMedia'](_0x3069ee(0xbd))[_0x3069ee(0xaf)];if(_0xe9b1ed)return;(function _0x385f62(){var _0x152fbe=_0x3069ee;if(Math[_0x152fbe(0xc1)](_0x544918)<0.4)return;if(_0x3d403a[_0x152fbe(0x95)]==='y')_0x3d403a['el'][_0x152fbe(0x98)]-=_0x544918;else _0x3d403a['el'][_0x152fbe(0x97)]-=_0x544918;_0x544918*=0.94,_0x4b6eff=requestAnimationFrame(_0x385f62);}());}_0x28ac86[_0x5ef113(0x99)](_0x5ef113(0xc3),_0x32c4d0,!![]),_0x28ac86[_0x5ef113(0x99)]('pointercancel',_0x32c4d0,!![]),_0x28ac86['addEventListener'](_0x5ef113(0xa0),function(_0x337534){var _0x1e1895=_0x5ef113;if(_0x45077d)_0x337534[_0x1e1895(0xb1)]();},!![]);}window[_0x5cdc03(0x9d)]={'ligar':_0x4f59d5};if(document[_0x5cdc03(0xa1)]===_0x5cdc03(0xa3))document['addEventListener'](_0x5cdc03(0x9a),function(){_0x4f59d5(document);});else _0x4f59d5(document);}()));
+/* Rolagem "de celular" nas demonstrações: clicar e arrastar com o mouse rola a tela, como o dedo.
+   A roda do mouse continua funcionando normalmente. Campos de texto, controles deslizantes, mapas e
+   elementos marcados com data-sem-arrastar ficam de fora. Depois de arrastar, o clique é cancelado
+   para não acionar o botão onde o arraste terminou. Uso: <script src="arrastar-rolar.js"></script>
+   (ou ArrastarRolar.ligar(documento) para ligar dentro de um iframe da mesma origem). */
+(function () {
+  'use strict';
+  var LIMIAR = 6;
+  var IGNORAR = 'input, textarea, select, [contenteditable="true"], input[type="range"], canvas, .maplibregl-map, .leaflet-container, [data-sem-arrastar]';
+
+  function rolavel(el, doc) {
+    var win = doc.defaultView;
+    for (var n = el; n && n !== doc.documentElement; n = n.parentElement) {
+      var cs = win.getComputedStyle(n);
+      if (/(auto|scroll)/.test(cs.overflowY) && n.scrollHeight > n.clientHeight + 2) return { el: n, eixo: 'y' };
+      if (/(auto|scroll)/.test(cs.overflowX) && n.scrollWidth > n.clientWidth + 2) return { el: n, eixo: 'x' };
+    }
+    var raiz = doc.scrollingElement || doc.documentElement;
+    return raiz.scrollHeight > raiz.clientHeight + 2 ? { el: raiz, eixo: 'y' } : null;
+  }
+
+  function ligar(doc) {
+    doc = doc || document;
+    if (doc.__arrastarRolar) return; doc.__arrastarRolar = true;
+    var alvo = null, x0 = 0, y0 = 0, t0 = 0, l0 = 0, arrastando = false, vel = 0, ultY = 0, ultT = 0, inercia = 0;
+
+    doc.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      if (e.target.closest && e.target.closest(IGNORAR)) return;
+      var r = rolavel(e.target, doc); if (!r) return;
+      cancelAnimationFrame(inercia);
+      alvo = r; x0 = e.clientX; y0 = e.clientY; t0 = r.el.scrollTop; l0 = r.el.scrollLeft; arrastando = false;
+      vel = 0; ultY = r.eixo === 'y' ? e.clientY : e.clientX; ultT = performance.now();
+    }, true);
+
+    doc.addEventListener('pointermove', function (e) {
+      if (!alvo) return;
+      var dx = e.clientX - x0, dy = e.clientY - y0;
+      if (!arrastando) {
+        if (Math.abs(alvo.eixo === 'y' ? dy : dx) < LIMIAR) return;
+        arrastando = true; doc.documentElement.style.cursor = 'grabbing'; doc.documentElement.style.userSelect = 'none';
+      }
+      if (alvo.eixo === 'y') alvo.el.scrollTop = t0 - dy; else alvo.el.scrollLeft = l0 - dx;
+      var agora = performance.now(), p = alvo.eixo === 'y' ? e.clientY : e.clientX;
+      if (agora > ultT) { vel = (p - ultY) / (agora - ultT); ultY = p; ultT = agora; }
+      e.preventDefault();
+    }, true);
+
+    function soltar() {
+      if (!alvo) return;
+      var r = alvo; alvo = null;
+      doc.documentElement.style.cursor = ''; doc.documentElement.style.userSelect = '';
+      if (!arrastando) return;
+      // impede o clique no fim do arraste
+      var bloquear = function (ev) { ev.stopPropagation(); ev.preventDefault(); doc.removeEventListener('click', bloquear, true); };
+      doc.addEventListener('click', bloquear, true);
+      setTimeout(function () { doc.removeEventListener('click', bloquear, true); }, 250);
+      setTimeout(function () { arrastando = false; }, 0);
+      // inércia suave, como no celular
+      var v = vel * 16, reduz = doc.defaultView.matchMedia && doc.defaultView.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduz) return;
+      (function passo() {
+        if (Math.abs(v) < 0.4) return;
+        if (r.eixo === 'y') r.el.scrollTop -= v; else r.el.scrollLeft -= v;
+        v *= 0.94; inercia = requestAnimationFrame(passo);
+      })();
+    }
+    doc.addEventListener('pointerup', soltar, true);
+    doc.addEventListener('pointercancel', soltar, true);
+    doc.addEventListener('dragstart', function (e) { if (alvo) e.preventDefault(); }, true);
+  }
+
+  window.ArrastarRolar = { ligar: ligar };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { ligar(document); });
+  else ligar(document);
+})();
